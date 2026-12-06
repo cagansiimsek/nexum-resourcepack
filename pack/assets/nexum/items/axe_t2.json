@@ -1,0 +1,126 @@
+{
+ "hand_animation_on_swap": false,
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "entries": [
+   {
+    "threshold": 0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f00"
+    }
+   },
+   {
+    "threshold": 1,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f01"
+    }
+   },
+   {
+    "threshold": 2,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f02"
+    }
+   },
+   {
+    "threshold": 3,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f03"
+    }
+   },
+   {
+    "threshold": 4,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f04"
+    }
+   },
+   {
+    "threshold": 5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f05"
+    }
+   },
+   {
+    "threshold": 6,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f06"
+    }
+   },
+   {
+    "threshold": 7,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f07"
+    }
+   },
+   {
+    "threshold": 8,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f08"
+    }
+   },
+   {
+    "threshold": 9,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f09"
+    }
+   },
+   {
+    "threshold": 10,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f10"
+    }
+   },
+   {
+    "threshold": 11,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f11"
+    }
+   },
+   {
+    "threshold": 12,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f12"
+    }
+   },
+   {
+    "threshold": 13,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f13"
+    }
+   },
+   {
+    "threshold": 14,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f14"
+    }
+   },
+   {
+    "threshold": 15,
+    "model": {
+     "type": "minecraft:model",
+     "model": "nexum:item/axe_t2/f15"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "nexum:item/axe_t2/f00"
+  }
+ }
+}
