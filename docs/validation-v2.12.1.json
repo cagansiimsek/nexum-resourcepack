@@ -1,0 +1,26 @@
+{
+  "base": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.12.0.zip",
+  "pack": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.12.1.zip",
+  "entries": 7426,
+  "mirrored": [
+    "assets/nexum/models/item/pickaxe_t7/f00.json",
+    "assets/nexum/models/item/pickaxe_t7/f01.json",
+    "assets/nexum/models/item/pickaxe_t7/f02.json",
+    "assets/nexum/models/item/pickaxe_t7/f03.json",
+    "assets/nexum/models/item/pickaxe_t7/f04.json",
+    "assets/nexum/models/item/pickaxe_t7/f05.json",
+    "assets/nexum/models/item/pickaxe_t7/f06.json",
+    "assets/nexum/models/item/pickaxe_t7/f07.json",
+    "assets/nexum/models/item/pickaxe_t7/f08.json",
+    "assets/nexum/models/item/pickaxe_t7/f09.json",
+    "assets/nexum/models/item/pickaxe_t7/f10.json",
+    "assets/nexum/models/item/pickaxe_t7/f11.json",
+    "assets/nexum/models/item/pickaxe_t7/f12.json",
+    "assets/nexum/models/item/pickaxe_t7/f13.json",
+    "assets/nexum/models/item/pickaxe_t7/f14.json",
+    "assets/nexum/models/item/pickaxe_t7/f15.json"
+  ],
+  "changed_from_base_other": [],
+  "bytes": 8117636,
+  "sha1": "3a43eff498f1bcb613d732b5374bc92e595680c6"
+}
