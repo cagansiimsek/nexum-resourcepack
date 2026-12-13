@@ -1,0 +1,11 @@
+{
+  "base": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.20.0.zip",
+  "pack": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.20.1.zip",
+  "entries": 7591,
+  "mirrored": [
+    "assets/nexum/models/item/pickaxe_t1.json"
+  ],
+  "changed_from_base_other": [],
+  "bytes": 8328957,
+  "sha1": "6ab9ca5851d40d7b77725337ed54dcddd6508a58"
+}
