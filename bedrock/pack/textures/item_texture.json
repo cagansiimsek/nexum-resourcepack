@@ -692,6 +692,30 @@
     "nexum_hoe_t5": {
       "textures": "textures/items/nexum/nexum_hoe_t5"
     },
+    "nexum_ornament_automaton": {
+      "textures": "textures/items/nexum/nexum_ornament_automaton"
+    },
+    "nexum_ornament_banner_pole": {
+      "textures": "textures/items/nexum/nexum_ornament_banner_pole"
+    },
+    "nexum_ornament_brass_gear": {
+      "textures": "textures/items/nexum/nexum_ornament_brass_gear"
+    },
+    "nexum_ornament_empty_throne": {
+      "textures": "textures/items/nexum/nexum_ornament_empty_throne"
+    },
+    "nexum_ornament_great_engine": {
+      "textures": "textures/items/nexum/nexum_ornament_great_engine"
+    },
+    "nexum_ornament_spirit_lantern": {
+      "textures": "textures/items/nexum/nexum_ornament_spirit_lantern"
+    },
+    "nexum_ornament_spirit_shrine": {
+      "textures": "textures/items/nexum/nexum_ornament_spirit_shrine"
+    },
+    "nexum_ornament_steam_pipes": {
+      "textures": "textures/items/nexum/nexum_ornament_steam_pipes"
+    },
     "nexum_pickaxe_t1": {
       "textures": "textures/items/nexum/nexum_pickaxe_t1"
     },

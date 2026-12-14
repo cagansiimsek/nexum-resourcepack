@@ -2667,6 +2667,94 @@
       },
       {
         "type": "definition",
+        "model": "nexum:ornament_automaton",
+        "bedrock_identifier": "nexum:nexum_ornament_automaton",
+        "display_name": "Clockwork Automaton Figure",
+        "bedrock_options": {
+          "icon": "nexum_ornament_automaton",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_banner_pole",
+        "bedrock_identifier": "nexum:nexum_ornament_banner_pole",
+        "display_name": "Royal Banner Pole",
+        "bedrock_options": {
+          "icon": "nexum_ornament_banner_pole",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_brass_gear",
+        "bedrock_identifier": "nexum:nexum_ornament_brass_gear",
+        "display_name": "Brass Gear",
+        "bedrock_options": {
+          "icon": "nexum_ornament_brass_gear",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_empty_throne",
+        "bedrock_identifier": "nexum:nexum_ornament_empty_throne",
+        "display_name": "The Empty Throne",
+        "bedrock_options": {
+          "icon": "nexum_ornament_empty_throne",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_great_engine",
+        "bedrock_identifier": "nexum:nexum_ornament_great_engine",
+        "display_name": "The Great Engine",
+        "bedrock_options": {
+          "icon": "nexum_ornament_great_engine",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_spirit_lantern",
+        "bedrock_identifier": "nexum:nexum_ornament_spirit_lantern",
+        "display_name": "Spirit Lantern",
+        "bedrock_options": {
+          "icon": "nexum_ornament_spirit_lantern",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_spirit_shrine",
+        "bedrock_identifier": "nexum:nexum_ornament_spirit_shrine",
+        "display_name": "Spirit Shrine",
+        "bedrock_options": {
+          "icon": "nexum_ornament_spirit_shrine",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_steam_pipes",
+        "bedrock_identifier": "nexum:nexum_ornament_steam_pipes",
+        "display_name": "Steam Pipe Stack",
+        "bedrock_options": {
+          "icon": "nexum_ornament_steam_pipes",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "nexum:trophy_geode_bronze",
         "bedrock_identifier": "nexum:nexum_trophy_geode_bronze",
         "display_name": "Bronze Geode Trophy",

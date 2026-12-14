@@ -427,6 +427,11 @@ def gather_uses(repo, notes):
     for cid, d in cos.items():
         if isinstance(d, dict) and d.get("hat-model"):
             add("PAPER", d["hat-model"], strip_mm(d.get("name", "")), "cosmetics.yml:" + cid + " (HatDisplays, base PAPER)")
+        # Town decorations stage 3 (crate ornaments): the 3D ornament a player sets out in the Town (TrophyDisplays shows it as a PAPER
+        # with this item model, FIXED display like the trophies; the /cosmetics icon is the same PAPER). The cap block Bedrock players
+        # see in the world is in decorations.yml ornaments.<id>.cap and needs no model.
+        if isinstance(d, dict) and d.get("category") == "ornaments" and d.get("model"):
+            add("PAPER", d["model"], strip_mm(d.get("name", "")), "cosmetics.yml:" + cid + " (ornament, TrophyDisplays, base PAPER)")
 
     fx = (load_yaml(cfg / "effects.yml").get("pieces") or {}).get("models", {}) or {}
     for fid, d in fx.items():
