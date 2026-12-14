@@ -1,0 +1,336 @@
+{
+  "notes": [
+    "nexum:axe_t2: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:axe_t3: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:axe_t4: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:hoe_t2: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:hoe_t3: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:hoe_t4: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:hoe_t5: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:pickaxe_t3: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:pickaxe_t6: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:pickaxe_t7: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:pickaxe_t8: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:sickle_t2: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:sickle_t3: definition type minecraft:range_dispatch, used the fallback/first model",
+    "nexum:sickle_t4: definition type minecraft:range_dispatch, used the fallback/first model"
+  ],
+  "java_version": [
+    2,
+    23,
+    0
+  ],
+  "java_item_definitions": 287,
+  "bedrock_entries": 279,
+  "distinct_icons": 261,
+  "base_items": {
+    "minecraft:angler_pottery_sherd": 2,
+    "minecraft:archer_pottery_sherd": 2,
+    "minecraft:arms_up_pottery_sherd": 2,
+    "minecraft:black_dye": 1,
+    "minecraft:blade_pottery_sherd": 3,
+    "minecraft:blaze_powder": 1,
+    "minecraft:blaze_rod": 2,
+    "minecraft:bone": 2,
+    "minecraft:bowl": 5,
+    "minecraft:bread": 1,
+    "minecraft:brewer_pottery_sherd": 1,
+    "minecraft:brick": 1,
+    "minecraft:burn_pottery_sherd": 3,
+    "minecraft:chest": 1,
+    "minecraft:chiseled_stone_bricks": 1,
+    "minecraft:clay_ball": 1,
+    "minecraft:clock": 1,
+    "minecraft:cobweb": 1,
+    "minecraft:compass": 1,
+    "minecraft:copper_boots": 1,
+    "minecraft:copper_chestplate": 1,
+    "minecraft:copper_helmet": 1,
+    "minecraft:copper_ingot": 1,
+    "minecraft:copper_leggings": 1,
+    "minecraft:crying_obsidian": 1,
+    "minecraft:danger_pottery_sherd": 2,
+    "minecraft:diamond_hoe": 1,
+    "minecraft:echo_shard": 1,
+    "minecraft:emerald": 1,
+    "minecraft:end_rod": 3,
+    "minecraft:ender_chest": 1,
+    "minecraft:explorer_pottery_sherd": 2,
+    "minecraft:feather": 1,
+    "minecraft:fire_charge": 1,
+    "minecraft:flint": 1,
+    "minecraft:flow_pottery_sherd": 2,
+    "minecraft:friend_pottery_sherd": 1,
+    "minecraft:gilded_blackstone": 4,
+    "minecraft:glowstone_dust": 1,
+    "minecraft:gold_ingot": 1,
+    "minecraft:gold_nugget": 3,
+    "minecraft:golden_boots": 1,
+    "minecraft:golden_chestplate": 1,
+    "minecraft:golden_helmet": 3,
+    "minecraft:golden_leggings": 1,
+    "minecraft:golden_sword": 1,
+    "minecraft:guster_pottery_sherd": 3,
+    "minecraft:heart_of_the_sea": 1,
+    "minecraft:heart_pottery_sherd": 3,
+    "minecraft:howl_pottery_sherd": 1,
+    "minecraft:iron_axe": 5,
+    "minecraft:iron_boots": 1,
+    "minecraft:iron_chestplate": 1,
+    "minecraft:iron_helmet": 1,
+    "minecraft:iron_hoe": 6,
+    "minecraft:iron_leggings": 1,
+    "minecraft:iron_nugget": 1,
+    "minecraft:iron_pickaxe": 9,
+    "minecraft:iron_sword": 1,
+    "minecraft:leather": 1,
+    "minecraft:miner_pottery_sherd": 2,
+    "minecraft:mourner_pottery_sherd": 2,
+    "minecraft:nether_brick": 1,
+    "minecraft:netherite_boots": 1,
+    "minecraft:netherite_chestplate": 1,
+    "minecraft:netherite_helmet": 1,
+    "minecraft:netherite_hoe": 1,
+    "minecraft:netherite_ingot": 1,
+    "minecraft:netherite_leggings": 1,
+    "minecraft:netherite_sword": 1,
+    "minecraft:oak_log": 1,
+    "minecraft:oak_sapling": 1,
+    "minecraft:paper": 124,
+    "minecraft:phantom_membrane": 1,
+    "minecraft:pink_petals": 2,
+    "minecraft:plenty_pottery_sherd": 1,
+    "minecraft:pointed_dripstone": 1,
+    "minecraft:polished_blackstone_bricks": 1,
+    "minecraft:prismarine_crystals": 1,
+    "minecraft:prize_pottery_sherd": 3,
+    "minecraft:quartz": 1,
+    "minecraft:rabbit_foot": 1,
+    "minecraft:rabbit_hide": 1,
+    "minecraft:raw_iron": 1,
+    "minecraft:redstone": 1,
+    "minecraft:scrape_pottery_sherd": 1,
+    "minecraft:sheaf_pottery_sherd": 1,
+    "minecraft:shelter_pottery_sherd": 2,
+    "minecraft:skull_pottery_sherd": 4,
+    "minecraft:snort_pottery_sherd": 2,
+    "minecraft:stick": 3,
+    "minecraft:stone_hoe": 1,
+    "minecraft:stone_sword": 1,
+    "minecraft:string": 1,
+    "minecraft:sweet_berries": 1,
+    "minecraft:target": 1,
+    "minecraft:wheat": 1,
+    "minecraft:wooden_hoe": 1
+  },
+  "java_definitions_without_mapping": [
+    "grindcore:armour_t1_boots",
+    "grindcore:armour_t1_chestplate",
+    "grindcore:armour_t1_helmet",
+    "grindcore:armour_t1_leggings",
+    "grindcore:armour_t2_boots",
+    "grindcore:armour_t2_chestplate",
+    "grindcore:armour_t2_helmet",
+    "grindcore:armour_t2_leggings",
+    "grindcore:armour_t3_boots",
+    "grindcore:armour_t3_chestplate",
+    "grindcore:armour_t3_helmet",
+    "grindcore:armour_t3_leggings",
+    "grindcore:armour_t4_boots",
+    "grindcore:armour_t4_chestplate",
+    "grindcore:armour_t4_helmet",
+    "grindcore:armour_t4_leggings",
+    "grindcore:blighted_vessel",
+    "grindcore:caravan_silk",
+    "grindcore:copper_sword",
+    "grindcore:crown_of_exile",
+    "grindcore:gilded_sword",
+    "grindcore:iron_sword",
+    "grindcore:molten_core",
+    "grindcore:reinforced_cobblestone",
+    "grindcore:sovereign_sword",
+    "grindcore:verdant_heart"
+  ],
+  "config_models_without_java_definition": [
+    [
+      "minecraft:baked_potato",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:barrel",
+      [
+        "minecraft:gilded_blackstone"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:beetroot",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:carrot",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:coal",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:coal_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:diamond",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:diamond_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:emerald",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:emerald_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:gold_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:gold_ingot",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:hay_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:iron_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:iron_ingot",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:lapis_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:lapis_lazuli",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:nether_wart",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:nether_wart_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:potato",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:raw_copper",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:raw_copper_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:redstone",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:redstone_block",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ],
+    [
+      "minecraft:wheat",
+      [
+        "minecraft:paper"
+      ],
+      "vanilla item model, not part of the Nexum pack (Geyser shows the base item unless mapped by hand)"
+    ]
+  ],
+  "definitions_without_icon": [],
+  "icon_kind_counts": {
+    "3d": 175,
+    "flat": 112
+  }
+}

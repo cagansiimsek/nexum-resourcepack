@@ -1,0 +1,3270 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:angler_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t1_birch_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t1_birch_logs_angler_pottery_sherd",
+        "display_name": "Birch Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t1_birch_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:pasture_tusk",
+        "bedrock_identifier": "nexum:grindcore_pasture_tusk",
+        "display_name": "Pasture Tusk",
+        "bedrock_options": {
+          "icon": "grindcore_pasture_tusk",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:archer_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:feathered_crest",
+        "bedrock_identifier": "nexum:grindcore_feathered_crest",
+        "display_name": "Feathered Crest",
+        "bedrock_options": {
+          "icon": "grindcore_feathered_crest",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_oak_logs_archer_pottery_sherd",
+        "display_name": "Sturdy Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:arms_up_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_mangrove_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_mangrove_logs_arms_up_pottery_sherd",
+        "display_name": "Mangrove Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_mangrove_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:pasture_hide",
+        "bedrock_identifier": "nexum:grindcore_pasture_hide",
+        "display_name": "Pasture Hide",
+        "bedrock_options": {
+          "icon": "grindcore_pasture_hide",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:black_dye": [
+      {
+        "type": "definition",
+        "model": "grindcore:coal_briquette",
+        "bedrock_identifier": "nexum:grindcore_coal_briquette",
+        "display_name": "Coal Briquette",
+        "bedrock_options": {
+          "icon": "grindcore_coal_briquette",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:blade_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:embercap",
+        "bedrock_identifier": "nexum:grindcore_embercap_blade_pottery_sherd",
+        "display_name": "Embercap",
+        "bedrock_options": {
+          "icon": "grindcore_embercap",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_spruce_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_spruce_logs_blade_pottery_sherd",
+        "display_name": "Spruce Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_spruce_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:reinforced_masonry",
+        "bedrock_identifier": "nexum:grindcore_reinforced_masonry",
+        "display_name": "Reinforced Masonry",
+        "bedrock_options": {
+          "icon": "grindcore_reinforced_masonry",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:blaze_powder": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_ember_drake",
+        "bedrock_identifier": "nexum:grindcore_spirit_ember_drake",
+        "display_name": "Ember Drake",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_ember_drake",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:blaze_rod": [
+      {
+        "type": "definition",
+        "model": "grindcore:hardened_grip",
+        "bedrock_identifier": "nexum:grindcore_hardened_grip",
+        "display_name": "Hardened Grip",
+        "bedrock_options": {
+          "icon": "grindcore_hardened_grip",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:hardened_timber",
+        "bedrock_identifier": "nexum:grindcore_hardened_timber",
+        "display_name": "Hardened Timber",
+        "bedrock_options": {
+          "icon": "grindcore_hardened_timber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:bone": [
+      {
+        "type": "definition",
+        "model": "grindcore:advanced_grip",
+        "bedrock_identifier": "nexum:grindcore_advanced_grip",
+        "display_name": "Advanced Grip",
+        "bedrock_options": {
+          "icon": "grindcore_advanced_grip",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_battle_hound",
+        "bedrock_identifier": "nexum:grindcore_spirit_battle_hound",
+        "display_name": "Battle Hound",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_battle_hound",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:bowl": [
+      {
+        "type": "definition",
+        "model": "grindcore:carrot_broth",
+        "bedrock_identifier": "nexum:grindcore_carrot_broth",
+        "display_name": "Carrot Broth",
+        "bedrock_options": {
+          "icon": "grindcore_carrot_broth",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:crownmeal",
+        "bedrock_identifier": "nexum:grindcore_crownmeal",
+        "display_name": "Crownmeal",
+        "bedrock_options": {
+          "icon": "grindcore_crownmeal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:embercap_meal",
+        "bedrock_identifier": "nexum:grindcore_embercap_meal",
+        "display_name": "Embercap Meal",
+        "bedrock_options": {
+          "icon": "grindcore_embercap_meal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:hearty_stew",
+        "bedrock_identifier": "nexum:grindcore_hearty_stew",
+        "display_name": "Hearty Stew",
+        "bedrock_options": {
+          "icon": "grindcore_hearty_stew",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:ironbloom_meal",
+        "bedrock_identifier": "nexum:grindcore_ironbloom_meal",
+        "display_name": "Ironbloom Meal",
+        "bedrock_options": {
+          "icon": "grindcore_ironbloom_meal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:bread": [
+      {
+        "type": "definition",
+        "model": "grindcore:artisan_bread",
+        "bedrock_identifier": "nexum:grindcore_artisan_bread",
+        "display_name": "Artisan Bread",
+        "bedrock_options": {
+          "icon": "grindcore_artisan_bread",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:brewer_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t3_spruce_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t3_spruce_logs_brewer_pottery_sherd",
+        "display_name": "Highland Spruce Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t3_spruce_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:brick": [
+      {
+        "type": "definition",
+        "model": "grindcore:reinforced_frame",
+        "bedrock_identifier": "nexum:grindcore_reinforced_frame",
+        "display_name": "Reinforced Frame",
+        "bedrock_options": {
+          "icon": "grindcore_reinforced_frame",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:burn_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:ash_core",
+        "bedrock_identifier": "nexum:grindcore_ash_core",
+        "display_name": "Ash Core",
+        "bedrock_options": {
+          "icon": "grindcore_ash_core",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:iron_fittings",
+        "bedrock_identifier": "nexum:grindcore_iron_fittings",
+        "display_name": "Iron Fittings",
+        "bedrock_options": {
+          "icon": "grindcore_iron_fittings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:ironbloom",
+        "bedrock_identifier": "nexum:grindcore_ironbloom_burn_pottery_sherd",
+        "display_name": "Ironbloom",
+        "bedrock_options": {
+          "icon": "grindcore_ironbloom",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:chest": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_treasure_chest",
+        "bedrock_identifier": "nexum:nexum_fx_treasure_chest",
+        "display_name": "Effect piece treasure chest",
+        "bedrock_options": {
+          "icon": "nexum_fx_treasure_chest",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:chiseled_stone_bricks": [
+      {
+        "type": "definition",
+        "model": "grindcore:carpenters_bench",
+        "bedrock_identifier": "nexum:grindcore_carpenters_bench",
+        "display_name": "Carpenter's Bench",
+        "bedrock_options": {
+          "icon": "grindcore_carpenters_bench",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:clay_ball": [
+      {
+        "type": "definition",
+        "model": "grindcore:mortar",
+        "bedrock_identifier": "nexum:grindcore_mortar",
+        "display_name": "Mortar",
+        "bedrock_options": {
+          "icon": "grindcore_mortar",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:clock": [
+      {
+        "type": "definition",
+        "model": "grindcore:clockwork_gear",
+        "bedrock_identifier": "nexum:grindcore_clockwork_gear",
+        "display_name": "Clockwork Gear",
+        "bedrock_options": {
+          "icon": "grindcore_clockwork_gear",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:cobweb": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_ground_crack",
+        "bedrock_identifier": "nexum:nexum_fx_ground_crack",
+        "display_name": "Effect piece ground crack",
+        "bedrock_options": {
+          "icon": "nexum_fx_ground_crack",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:compass": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_compass_needle",
+        "bedrock_identifier": "nexum:nexum_fx_compass_needle",
+        "display_name": "Effect piece compass needle",
+        "bedrock_options": {
+          "icon": "nexum_fx_compass_needle",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:copper_boots": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t1_boots",
+        "bedrock_identifier": "nexum:nexum_armour_t1_boots",
+        "display_name": "Copper Boots",
+        "bedrock_options": {
+          "icon": "nexum_armour_t1_boots",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:copper_chestplate": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t1_chestplate",
+        "bedrock_identifier": "nexum:nexum_armour_t1_chestplate",
+        "display_name": "Copper Chestplate",
+        "bedrock_options": {
+          "icon": "nexum_armour_t1_chestplate",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:copper_helmet": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t1_helmet",
+        "bedrock_identifier": "nexum:nexum_armour_t1_helmet",
+        "display_name": "Copper Helmet",
+        "bedrock_options": {
+          "icon": "nexum_armour_t1_helmet",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:copper_ingot": [
+      {
+        "type": "definition",
+        "model": "grindcore:armour_plate_t1",
+        "bedrock_identifier": "nexum:grindcore_armour_plate_t1",
+        "display_name": "Armour Plate I",
+        "bedrock_options": {
+          "icon": "grindcore_armour_plate_t1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:copper_leggings": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t1_leggings",
+        "bedrock_identifier": "nexum:nexum_armour_t1_leggings",
+        "display_name": "Copper Leggings",
+        "bedrock_options": {
+          "icon": "nexum_armour_t1_leggings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:crying_obsidian": [
+      {
+        "type": "definition",
+        "model": "grindcore:summoners_altar",
+        "bedrock_identifier": "nexum:grindcore_summoners_altar",
+        "display_name": "Summoner's Altar",
+        "bedrock_options": {
+          "icon": "grindcore_summoners_altar",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:danger_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:plague_ichor",
+        "bedrock_identifier": "nexum:grindcore_plague_ichor",
+        "display_name": "Plague Ichor",
+        "bedrock_options": {
+          "icon": "grindcore_plague_ichor",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:plaguebringer_egg",
+        "bedrock_identifier": "nexum:grindcore_plaguebringer_egg",
+        "display_name": "Plaguebringer Egg",
+        "bedrock_options": {
+          "icon": "grindcore_plaguebringer_egg",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:diamond_hoe": [
+      {
+        "type": "definition",
+        "model": "nexum:hoe_t4",
+        "bedrock_identifier": "nexum:nexum_hoe_t4",
+        "display_name": "Harvester Hoe Tier 4",
+        "bedrock_options": {
+          "icon": "nexum_hoe_t4",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:echo_shard": [
+      {
+        "type": "definition",
+        "model": "grindcore:armour_plate_t4",
+        "bedrock_identifier": "nexum:grindcore_armour_plate_t4",
+        "display_name": "Armour Plate IV",
+        "bedrock_options": {
+          "icon": "grindcore_armour_plate_t4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:emerald": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_gem_beetle",
+        "bedrock_identifier": "nexum:grindcore_spirit_gem_beetle",
+        "display_name": "Gem Beetle",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_gem_beetle",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:end_rod": [
+      {
+        "type": "definition",
+        "model": "grindcore:ancient_timber",
+        "bedrock_identifier": "nexum:grindcore_ancient_timber",
+        "display_name": "Ancient Timber",
+        "bedrock_options": {
+          "icon": "grindcore_ancient_timber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:sovereign_grip",
+        "bedrock_identifier": "nexum:grindcore_sovereign_grip",
+        "display_name": "Sovereign Grip",
+        "bedrock_options": {
+          "icon": "grindcore_sovereign_grip",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_spark_orb",
+        "bedrock_identifier": "nexum:nexum_fx_spark_orb",
+        "display_name": "Effect piece spark orb",
+        "bedrock_options": {
+          "icon": "nexum_fx_spark_orb",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:ender_chest": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_treasure_chest_open",
+        "bedrock_identifier": "nexum:nexum_fx_treasure_chest_open",
+        "display_name": "Effect piece treasure chest open",
+        "bedrock_options": {
+          "icon": "nexum_fx_treasure_chest_open",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:explorer_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:carved_obsidian",
+        "bedrock_identifier": "nexum:grindcore_carved_obsidian",
+        "display_name": "Carved Obsidian",
+        "bedrock_options": {
+          "icon": "grindcore_carved_obsidian",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t1_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t1_oak_logs_explorer_pottery_sherd",
+        "display_name": "Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t1_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:feather": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_bounty_raven",
+        "bedrock_identifier": "nexum:grindcore_spirit_bounty_raven",
+        "display_name": "Bounty Raven",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_bounty_raven",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:fire_charge": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_fortune_phoenix",
+        "bedrock_identifier": "nexum:grindcore_spirit_fortune_phoenix",
+        "display_name": "Fortune Phoenix",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_fortune_phoenix",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:flint": [
+      {
+        "type": "definition",
+        "model": "grindcore:cart_patch_kit",
+        "bedrock_identifier": "nexum:grindcore_cart_patch_kit",
+        "display_name": "Cart Patch Kit",
+        "bedrock_options": {
+          "icon": "grindcore_cart_patch_kit",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:flow_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:dressed_slate",
+        "bedrock_identifier": "nexum:grindcore_dressed_slate",
+        "display_name": "Dressed Slate",
+        "bedrock_options": {
+          "icon": "grindcore_dressed_slate",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:fieldmint",
+        "bedrock_identifier": "nexum:grindcore_fieldmint_flow_pottery_sherd",
+        "display_name": "Fieldmint",
+        "bedrock_options": {
+          "icon": "grindcore_fieldmint",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:friend_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:copper_components",
+        "bedrock_identifier": "nexum:grindcore_copper_components",
+        "display_name": "Copper Components",
+        "bedrock_options": {
+          "icon": "grindcore_copper_components",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:gilded_blackstone": [
+      {
+        "type": "definition",
+        "model": "grindcore:armourers_forge",
+        "bedrock_identifier": "nexum:grindcore_armourers_forge",
+        "display_name": "Armourer's Forge",
+        "bedrock_options": {
+          "icon": "grindcore_armourers_forge",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:bakers_table",
+        "bedrock_identifier": "nexum:grindcore_bakers_table",
+        "display_name": "Baker's Table",
+        "bedrock_options": {
+          "icon": "grindcore_bakers_table",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:masons_bench",
+        "bedrock_identifier": "nexum:grindcore_masons_bench",
+        "display_name": "Mason's Bench",
+        "bedrock_options": {
+          "icon": "grindcore_masons_bench",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:weavers_loom",
+        "bedrock_identifier": "nexum:grindcore_weavers_loom",
+        "display_name": "Weaver's Loom",
+        "bedrock_options": {
+          "icon": "grindcore_weavers_loom",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:glowstone_dust": [
+      {
+        "type": "definition",
+        "model": "grindcore:saffron_spice",
+        "bedrock_identifier": "nexum:grindcore_saffron_spice",
+        "display_name": "Saffron Spice",
+        "bedrock_options": {
+          "icon": "grindcore_saffron_spice",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:gold_ingot": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_golden_dragon",
+        "bedrock_identifier": "nexum:grindcore_spirit_golden_dragon",
+        "display_name": "Golden Dragon",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_golden_dragon",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:gold_nugget": [
+      {
+        "type": "definition",
+        "model": "grindcore:armour_plate_t3",
+        "bedrock_identifier": "nexum:grindcore_armour_plate_t3",
+        "display_name": "Armour Plate III",
+        "bedrock_options": {
+          "icon": "grindcore_armour_plate_t3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:gilded_fittings",
+        "bedrock_identifier": "nexum:grindcore_gilded_fittings",
+        "display_name": "Gilded Fittings",
+        "bedrock_options": {
+          "icon": "grindcore_gilded_fittings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_gold_coin",
+        "bedrock_identifier": "nexum:nexum_fx_gold_coin",
+        "display_name": "Effect piece gold coin",
+        "bedrock_options": {
+          "icon": "nexum_fx_gold_coin",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:golden_boots": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t3_boots",
+        "bedrock_identifier": "nexum:nexum_armour_t3_boots",
+        "display_name": "Gilded Boots",
+        "bedrock_options": {
+          "icon": "nexum_armour_t3_boots",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:golden_chestplate": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t3_chestplate",
+        "bedrock_identifier": "nexum:nexum_armour_t3_chestplate",
+        "display_name": "Gilded Chestplate",
+        "bedrock_options": {
+          "icon": "nexum_armour_t3_chestplate",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:golden_helmet": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t3_helmet",
+        "bedrock_identifier": "nexum:nexum_armour_t3_helmet",
+        "display_name": "Gilded Helmet",
+        "bedrock_options": {
+          "icon": "nexum_armour_t3_helmet",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_halo_ring",
+        "bedrock_identifier": "nexum:nexum_fx_halo_ring",
+        "display_name": "Effect piece halo ring",
+        "bedrock_options": {
+          "icon": "nexum_fx_halo_ring",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_vein_crown",
+        "bedrock_identifier": "nexum:nexum_fx_vein_crown",
+        "display_name": "Effect piece vein crown",
+        "bedrock_options": {
+          "icon": "nexum_fx_vein_crown",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:golden_leggings": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t3_leggings",
+        "bedrock_identifier": "nexum:nexum_armour_t3_leggings",
+        "display_name": "Gilded Leggings",
+        "bedrock_options": {
+          "icon": "nexum_armour_t3_leggings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:golden_sword": [
+      {
+        "type": "definition",
+        "model": "nexum:sword_t3",
+        "bedrock_identifier": "nexum:nexum_sword_t3",
+        "display_name": "Gilded Sword",
+        "bedrock_options": {
+          "icon": "nexum_sword_t3",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:guster_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_dark_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_dark_oak_logs_guster_pottery_sherd",
+        "display_name": "Ancient Dark Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_dark_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:shulker_carapace",
+        "bedrock_identifier": "nexum:grindcore_shulker_carapace",
+        "display_name": "Shulker Carapace",
+        "bedrock_options": {
+          "icon": "grindcore_shulker_carapace",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:wild_fiber",
+        "bedrock_identifier": "nexum:grindcore_wild_fiber_guster_pottery_sherd",
+        "display_name": "Wild Fiber",
+        "bedrock_options": {
+          "icon": "grindcore_wild_fiber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:heart_of_the_sea": [
+      {
+        "type": "definition",
+        "model": "grindcore:sovereign_relic",
+        "bedrock_identifier": "nexum:grindcore_sovereign_relic",
+        "display_name": "Sovereign Relic",
+        "bedrock_options": {
+          "icon": "grindcore_sovereign_relic",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:heart_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_pale_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_pale_oak_logs_heart_pottery_sherd",
+        "display_name": "Aether Pale Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_pale_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:heartroot",
+        "bedrock_identifier": "nexum:grindcore_heartroot_heart_pottery_sherd",
+        "display_name": "Heartroot",
+        "bedrock_options": {
+          "icon": "grindcore_heartroot",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:webbed_heart",
+        "bedrock_identifier": "nexum:grindcore_webbed_heart",
+        "display_name": "Webbed Heart",
+        "bedrock_options": {
+          "icon": "grindcore_webbed_heart",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:howl_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:wooden_framework",
+        "bedrock_identifier": "nexum:grindcore_wooden_framework",
+        "display_name": "Wooden Framework",
+        "bedrock_options": {
+          "icon": "grindcore_wooden_framework",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_axe": [
+      {
+        "type": "definition",
+        "model": "grindcore:forestry_axe",
+        "bedrock_identifier": "nexum:grindcore_forestry_axe",
+        "display_name": "Forestry Axe",
+        "bedrock_options": {
+          "icon": "grindcore_forestry_axe",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:axe_t1",
+        "bedrock_identifier": "nexum:nexum_axe_t1",
+        "display_name": "Forestry Axe Look 1",
+        "bedrock_options": {
+          "icon": "nexum_axe_t1",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:axe_t2",
+        "bedrock_identifier": "nexum:nexum_axe_t2",
+        "display_name": "Forestry Axe Look 2",
+        "bedrock_options": {
+          "icon": "nexum_axe_t2",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:axe_t3",
+        "bedrock_identifier": "nexum:nexum_axe_t3",
+        "display_name": "Forestry Axe Look 3",
+        "bedrock_options": {
+          "icon": "nexum_axe_t3",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:axe_t4",
+        "bedrock_identifier": "nexum:nexum_axe_t4",
+        "display_name": "Forestry Axe Look 4",
+        "bedrock_options": {
+          "icon": "nexum_axe_t4",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_boots": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t2_boots",
+        "bedrock_identifier": "nexum:nexum_armour_t2_boots",
+        "display_name": "Iron Boots",
+        "bedrock_options": {
+          "icon": "nexum_armour_t2_boots",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_chestplate": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t2_chestplate",
+        "bedrock_identifier": "nexum:nexum_armour_t2_chestplate",
+        "display_name": "Iron Chestplate",
+        "bedrock_options": {
+          "icon": "nexum_armour_t2_chestplate",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_helmet": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t2_helmet",
+        "bedrock_identifier": "nexum:nexum_armour_t2_helmet",
+        "display_name": "Iron Helmet",
+        "bedrock_options": {
+          "icon": "nexum_armour_t2_helmet",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_hoe": [
+      {
+        "type": "definition",
+        "model": "grindcore:foraging_sickle",
+        "bedrock_identifier": "nexum:grindcore_foraging_sickle",
+        "display_name": "Foraging Sickle",
+        "bedrock_options": {
+          "icon": "grindcore_foraging_sickle",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:hoe_t3",
+        "bedrock_identifier": "nexum:nexum_hoe_t3",
+        "display_name": "Harvester Hoe Tier 3",
+        "bedrock_options": {
+          "icon": "nexum_hoe_t3",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:sickle_t1",
+        "bedrock_identifier": "nexum:nexum_sickle_t1",
+        "display_name": "Foraging Sickle Look 1",
+        "bedrock_options": {
+          "icon": "nexum_sickle_t1",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:sickle_t2",
+        "bedrock_identifier": "nexum:nexum_sickle_t2",
+        "display_name": "Foraging Sickle Look 2",
+        "bedrock_options": {
+          "icon": "nexum_sickle_t2",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:sickle_t3",
+        "bedrock_identifier": "nexum:nexum_sickle_t3",
+        "display_name": "Foraging Sickle Look 3",
+        "bedrock_options": {
+          "icon": "nexum_sickle_t3",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:sickle_t4",
+        "bedrock_identifier": "nexum:nexum_sickle_t4",
+        "display_name": "Foraging Sickle Look 4",
+        "bedrock_options": {
+          "icon": "nexum_sickle_t4",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_leggings": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t2_leggings",
+        "bedrock_identifier": "nexum:nexum_armour_t2_leggings",
+        "display_name": "Iron Leggings",
+        "bedrock_options": {
+          "icon": "nexum_armour_t2_leggings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_nugget": [
+      {
+        "type": "definition",
+        "model": "grindcore:armour_plate_t2",
+        "bedrock_identifier": "nexum:grindcore_armour_plate_t2",
+        "display_name": "Armour Plate II",
+        "bedrock_options": {
+          "icon": "grindcore_armour_plate_t2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:iron_pickaxe": [
+      {
+        "type": "definition",
+        "model": "grindcore:mining_pickaxe",
+        "bedrock_identifier": "nexum:grindcore_mining_pickaxe",
+        "display_name": "Mining Pickaxe",
+        "bedrock_options": {
+          "icon": "grindcore_mining_pickaxe",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t1",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t1",
+        "display_name": "Mining Pickaxe Tier 1",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t1",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t2",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t2",
+        "display_name": "Mining Pickaxe Tier 2",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t2",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t3",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t3",
+        "display_name": "Mining Pickaxe Tier 3",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t3",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t4",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t4",
+        "display_name": "Mining Pickaxe Tier 4",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t4",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t5",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t5",
+        "display_name": "Mining Pickaxe Tier 5",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t5",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t6",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t6",
+        "display_name": "Mining Pickaxe Tier 6",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t6",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t7",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t7",
+        "display_name": "Mining Pickaxe Tier 7",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t7",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:pickaxe_t8",
+        "bedrock_identifier": "nexum:nexum_pickaxe_t8",
+        "display_name": "Mining Pickaxe Tier 8",
+        "bedrock_options": {
+          "icon": "nexum_pickaxe_t8",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "type": "definition",
+        "model": "nexum:sword_t2",
+        "bedrock_identifier": "nexum:nexum_sword_t2",
+        "display_name": "Iron Sword",
+        "bedrock_options": {
+          "icon": "nexum_sword_t2",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:leather": [
+      {
+        "type": "definition",
+        "model": "grindcore:armour_lining",
+        "bedrock_identifier": "nexum:grindcore_armour_lining",
+        "display_name": "Armour Lining",
+        "bedrock_options": {
+          "icon": "grindcore_armour_lining",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:miner_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:cut_stone",
+        "bedrock_identifier": "nexum:grindcore_cut_stone",
+        "display_name": "Cut Stone",
+        "bedrock_options": {
+          "icon": "grindcore_cut_stone",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:reinforced_components",
+        "bedrock_identifier": "nexum:grindcore_reinforced_components",
+        "display_name": "Reinforced Components",
+        "bedrock_options": {
+          "icon": "grindcore_reinforced_components",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:mourner_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:blighted_bone",
+        "bedrock_identifier": "nexum:grindcore_blighted_bone",
+        "display_name": "Blighted Bone",
+        "bedrock_options": {
+          "icon": "grindcore_blighted_bone",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:pasture_guardian_egg",
+        "bedrock_identifier": "nexum:grindcore_pasture_guardian_egg",
+        "display_name": "Bramble-Spur Egg",
+        "bedrock_options": {
+          "icon": "grindcore_pasture_guardian_egg",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:nether_brick": [
+      {
+        "type": "definition",
+        "model": "grindcore:stone_foundation",
+        "bedrock_identifier": "nexum:grindcore_stone_foundation",
+        "display_name": "Stone Foundation",
+        "bedrock_options": {
+          "icon": "grindcore_stone_foundation",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_boots": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t4_boots",
+        "bedrock_identifier": "nexum:nexum_armour_t4_boots",
+        "display_name": "Sovereign Boots",
+        "bedrock_options": {
+          "icon": "nexum_armour_t4_boots",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t4_chestplate",
+        "bedrock_identifier": "nexum:nexum_armour_t4_chestplate",
+        "display_name": "Sovereign Chestplate",
+        "bedrock_options": {
+          "icon": "nexum_armour_t4_chestplate",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t4_helmet",
+        "bedrock_identifier": "nexum:nexum_armour_t4_helmet",
+        "display_name": "Sovereign Helmet",
+        "bedrock_options": {
+          "icon": "nexum_armour_t4_helmet",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "definition",
+        "model": "nexum:hoe_t5",
+        "bedrock_identifier": "nexum:nexum_hoe_t5",
+        "display_name": "Harvester Hoe Tier 5",
+        "bedrock_options": {
+          "icon": "nexum_hoe_t5",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_ingot": [
+      {
+        "type": "definition",
+        "model": "grindcore:damascus_bar",
+        "bedrock_identifier": "nexum:grindcore_damascus_bar",
+        "display_name": "Damascus Bar",
+        "bedrock_options": {
+          "icon": "grindcore_damascus_bar",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_leggings": [
+      {
+        "type": "definition",
+        "model": "nexum:armour_t4_leggings",
+        "bedrock_identifier": "nexum:nexum_armour_t4_leggings",
+        "display_name": "Sovereign Leggings",
+        "bedrock_options": {
+          "icon": "nexum_armour_t4_leggings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "nexum:sword_t4",
+        "bedrock_identifier": "nexum:nexum_sword_t4",
+        "display_name": "Sovereign Sword",
+        "bedrock_options": {
+          "icon": "nexum_sword_t4",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:oak_log": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_wood_owl",
+        "bedrock_identifier": "nexum:grindcore_spirit_wood_owl",
+        "display_name": "Wood Owl",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_wood_owl",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:oak_sapling": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_bark_squirrel",
+        "bedrock_identifier": "nexum:grindcore_spirit_bark_squirrel",
+        "display_name": "Bark Squirrel",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_bark_squirrel",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "grindcore:acc_aether_halo",
+        "bedrock_identifier": "nexum:grindcore_acc_aether_halo",
+        "display_name": "Aether Halo",
+        "bedrock_options": {
+          "icon": "grindcore_acc_aether_halo",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_baker_hat",
+        "bedrock_identifier": "nexum:grindcore_acc_baker_hat",
+        "display_name": "Baker's Hat",
+        "bedrock_options": {
+          "icon": "grindcore_acc_baker_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_flower_crown",
+        "bedrock_identifier": "nexum:grindcore_acc_flower_crown",
+        "display_name": "Flower Crown",
+        "bedrock_options": {
+          "icon": "grindcore_acc_flower_crown",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_forest_antlers",
+        "bedrock_identifier": "nexum:grindcore_acc_forest_antlers",
+        "display_name": "Forest Antlers",
+        "bedrock_options": {
+          "icon": "grindcore_acc_forest_antlers",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_merchant_top_hat",
+        "bedrock_identifier": "nexum:grindcore_acc_merchant_top_hat",
+        "display_name": "Merchant's Top Hat",
+        "bedrock_options": {
+          "icon": "grindcore_acc_merchant_top_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_miner_cap",
+        "bedrock_identifier": "nexum:grindcore_acc_miner_cap",
+        "display_name": "Miner's Lamp Cap",
+        "bedrock_options": {
+          "icon": "grindcore_acc_miner_cap",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_ram_horns",
+        "bedrock_identifier": "nexum:grindcore_acc_ram_horns",
+        "display_name": "Ram Horns",
+        "bedrock_options": {
+          "icon": "grindcore_acc_ram_horns",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_sovereign_crown",
+        "bedrock_identifier": "nexum:grindcore_acc_sovereign_crown",
+        "display_name": "Sovereign Crown",
+        "bedrock_options": {
+          "icon": "grindcore_acc_sovereign_crown",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_straw_hat",
+        "bedrock_identifier": "nexum:grindcore_acc_straw_hat",
+        "display_name": "Straw Hat",
+        "bedrock_options": {
+          "icon": "grindcore_acc_straw_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_trapper_hat",
+        "bedrock_identifier": "nexum:grindcore_acc_trapper_hat",
+        "display_name": "Trapper Hat",
+        "bedrock_options": {
+          "icon": "grindcore_acc_trapper_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:crownpetal",
+        "bedrock_identifier": "nexum:grindcore_crownpetal_paper",
+        "display_name": "Enchanted Crownpetal",
+        "bedrock_options": {
+          "icon": "grindcore_crownpetal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:duskshade",
+        "bedrock_identifier": "nexum:grindcore_duskshade_paper",
+        "display_name": "Enchanted Duskshade",
+        "bedrock_options": {
+          "icon": "grindcore_duskshade",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:embercap",
+        "bedrock_identifier": "nexum:grindcore_embercap_paper",
+        "display_name": "Enchanted Embercap",
+        "bedrock_options": {
+          "icon": "grindcore_embercap",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:field_bandage",
+        "bedrock_identifier": "nexum:grindcore_field_bandage",
+        "display_name": "Field Bandage",
+        "bedrock_options": {
+          "icon": "grindcore_field_bandage",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:fieldmint",
+        "bedrock_identifier": "nexum:grindcore_fieldmint_paper",
+        "display_name": "Enchanted Fieldmint",
+        "bedrock_options": {
+          "icon": "grindcore_fieldmint",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t1_birch_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t1_birch_logs_paper",
+        "display_name": "Enchanted Birch Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t1_birch_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t1_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t1_oak_logs_paper",
+        "display_name": "Enchanted Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t1_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_mangrove_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_mangrove_logs_paper",
+        "display_name": "Enchanted Mangrove Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_mangrove_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_oak_logs_paper",
+        "display_name": "Enchanted Sturdy Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t2_spruce_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t2_spruce_logs_paper",
+        "display_name": "Enchanted Spruce Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t2_spruce_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t3_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t3_oak_logs_paper",
+        "display_name": "Enchanted Highland Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t3_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t3_spruce_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t3_spruce_logs_paper",
+        "display_name": "Enchanted Highland Spruce Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t3_spruce_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_dark_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_dark_oak_logs_paper",
+        "display_name": "Enchanted Ancient Dark Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_dark_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_oak_logs_paper",
+        "display_name": "Enchanted Ancient Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_pale_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_pale_oak_logs_paper",
+        "display_name": "Enchanted Aether Pale Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_pale_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:heartroot",
+        "bedrock_identifier": "nexum:grindcore_heartroot_paper",
+        "display_name": "Enchanted Heartroot",
+        "bedrock_options": {
+          "icon": "grindcore_heartroot",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:heartroot_wrap",
+        "bedrock_identifier": "nexum:grindcore_heartroot_wrap",
+        "display_name": "Heartroot Wrap",
+        "bedrock_options": {
+          "icon": "grindcore_heartroot_wrap",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:ironbloom",
+        "bedrock_identifier": "nexum:grindcore_ironbloom_paper",
+        "display_name": "Enchanted Ironbloom",
+        "bedrock_options": {
+          "icon": "grindcore_ironbloom",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:marsh_reed",
+        "bedrock_identifier": "nexum:grindcore_marsh_reed_paper",
+        "display_name": "Enchanted Marsh Reed",
+        "bedrock_options": {
+          "icon": "grindcore_marsh_reed",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:minion_farming",
+        "bedrock_identifier": "nexum:grindcore_minion_farming",
+        "display_name": "Farming Automaton",
+        "bedrock_options": {
+          "icon": "grindcore_minion_farming",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:minion_forestry",
+        "bedrock_identifier": "nexum:grindcore_minion_forestry",
+        "display_name": "Forestry Automaton",
+        "bedrock_options": {
+          "icon": "grindcore_minion_forestry",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:minion_mining",
+        "bedrock_identifier": "nexum:grindcore_minion_mining",
+        "display_name": "Mining Automaton",
+        "bedrock_options": {
+          "icon": "grindcore_minion_mining",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:minion_slaying",
+        "bedrock_identifier": "nexum:grindcore_minion_slaying",
+        "display_name": "Slaying Automaton",
+        "bedrock_options": {
+          "icon": "grindcore_minion_slaying",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:provision_pack",
+        "bedrock_identifier": "nexum:grindcore_provision_pack",
+        "display_name": "Provision Pack",
+        "bedrock_options": {
+          "icon": "grindcore_provision_pack",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:royal_ledger_desk",
+        "bedrock_identifier": "nexum:grindcore_royal_ledger_desk",
+        "display_name": "Royal Ledger Desk",
+        "bedrock_options": {
+          "icon": "grindcore_royal_ledger_desk",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:warding_wrap",
+        "bedrock_identifier": "nexum:grindcore_warding_wrap",
+        "display_name": "Warding Wrap",
+        "bedrock_options": {
+          "icon": "grindcore_warding_wrap",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:wild_fiber",
+        "bedrock_identifier": "nexum:grindcore_wild_fiber_paper",
+        "display_name": "Enchanted Wild Fiber",
+        "bedrock_options": {
+          "icon": "grindcore_wild_fiber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_1",
+        "display_name": "Speech bubble 100 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_2",
+        "display_name": "Speech bubble 100 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_3",
+        "display_name": "Speech bubble 100 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_4",
+        "display_name": "Speech bubble 100 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_5",
+        "display_name": "Speech bubble 100 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_6",
+        "display_name": "Speech bubble 100 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_7",
+        "display_name": "Speech bubble 100 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_100_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_100_8",
+        "display_name": "Speech bubble 100 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_100_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_1",
+        "display_name": "Speech bubble 120 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_2",
+        "display_name": "Speech bubble 120 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_3",
+        "display_name": "Speech bubble 120 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_4",
+        "display_name": "Speech bubble 120 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_5",
+        "display_name": "Speech bubble 120 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_6",
+        "display_name": "Speech bubble 120 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_7",
+        "display_name": "Speech bubble 120 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_120_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_120_8",
+        "display_name": "Speech bubble 120 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_120_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_1",
+        "display_name": "Speech bubble 140 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_2",
+        "display_name": "Speech bubble 140 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_3",
+        "display_name": "Speech bubble 140 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_4",
+        "display_name": "Speech bubble 140 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_5",
+        "display_name": "Speech bubble 140 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_6",
+        "display_name": "Speech bubble 140 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_7",
+        "display_name": "Speech bubble 140 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_140_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_140_8",
+        "display_name": "Speech bubble 140 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_140_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_1",
+        "display_name": "Speech bubble 160 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_2",
+        "display_name": "Speech bubble 160 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_3",
+        "display_name": "Speech bubble 160 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_4",
+        "display_name": "Speech bubble 160 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_5",
+        "display_name": "Speech bubble 160 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_6",
+        "display_name": "Speech bubble 160 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_7",
+        "display_name": "Speech bubble 160 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_160_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_160_8",
+        "display_name": "Speech bubble 160 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_160_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_1",
+        "display_name": "Speech bubble 180 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_2",
+        "display_name": "Speech bubble 180 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_3",
+        "display_name": "Speech bubble 180 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_4",
+        "display_name": "Speech bubble 180 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_5",
+        "display_name": "Speech bubble 180 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_6",
+        "display_name": "Speech bubble 180 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_7",
+        "display_name": "Speech bubble 180 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_180_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_180_8",
+        "display_name": "Speech bubble 180 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_180_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_1",
+        "display_name": "Speech bubble 200 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_2",
+        "display_name": "Speech bubble 200 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_3",
+        "display_name": "Speech bubble 200 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_4",
+        "display_name": "Speech bubble 200 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_5",
+        "display_name": "Speech bubble 200 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_6",
+        "display_name": "Speech bubble 200 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_7",
+        "display_name": "Speech bubble 200 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_200_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_200_8",
+        "display_name": "Speech bubble 200 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_200_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_1",
+        "display_name": "Speech bubble 40 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_2",
+        "display_name": "Speech bubble 40 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_3",
+        "display_name": "Speech bubble 40 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_4",
+        "display_name": "Speech bubble 40 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_5",
+        "display_name": "Speech bubble 40 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_6",
+        "display_name": "Speech bubble 40 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_7",
+        "display_name": "Speech bubble 40 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_40_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_40_8",
+        "display_name": "Speech bubble 40 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_40_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_1",
+        "display_name": "Speech bubble 60 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_2",
+        "display_name": "Speech bubble 60 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_3",
+        "display_name": "Speech bubble 60 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_4",
+        "display_name": "Speech bubble 60 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_5",
+        "display_name": "Speech bubble 60 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_6",
+        "display_name": "Speech bubble 60 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_7",
+        "display_name": "Speech bubble 60 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_60_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_60_8",
+        "display_name": "Speech bubble 60 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_60_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_1",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_1",
+        "display_name": "Speech bubble 80 part 1",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_1",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_2",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_2",
+        "display_name": "Speech bubble 80 part 2",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_2",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_3",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_3",
+        "display_name": "Speech bubble 80 part 3",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_3",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_4",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_4",
+        "display_name": "Speech bubble 80 part 4",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_4",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_5",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_5",
+        "display_name": "Speech bubble 80 part 5",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_5",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_6",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_6",
+        "display_name": "Speech bubble 80 part 6",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_6",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_7",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_7",
+        "display_name": "Speech bubble 80 part 7",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_7",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:bubble_parchment_80_8",
+        "bedrock_identifier": "nexum:nexum_bubble_parchment_80_8",
+        "display_name": "Speech bubble 80 part 8",
+        "bedrock_options": {
+          "icon": "nexum_bubble_parchment_80_8",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_geode_bronze",
+        "bedrock_identifier": "nexum:nexum_trophy_geode_bronze",
+        "display_name": "Bronze Geode Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_geode_bronze",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_geode_gold",
+        "bedrock_identifier": "nexum:nexum_trophy_geode_gold",
+        "display_name": "Gold Geode Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_geode_gold",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_geode_silver",
+        "bedrock_identifier": "nexum:nexum_trophy_geode_silver",
+        "display_name": "Silver Geode Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_geode_silver",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_herbs_bronze",
+        "bedrock_identifier": "nexum:nexum_trophy_herbs_bronze",
+        "display_name": "Bronze Herb Bundle Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_herbs_bronze",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_herbs_gold",
+        "bedrock_identifier": "nexum:nexum_trophy_herbs_gold",
+        "display_name": "Gold Herb Bundle Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_herbs_gold",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_herbs_silver",
+        "bedrock_identifier": "nexum:nexum_trophy_herbs_silver",
+        "display_name": "Silver Herb Bundle Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_herbs_silver",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_quill_bronze",
+        "bedrock_identifier": "nexum:nexum_trophy_quill_bronze",
+        "display_name": "Bronze Quill Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_quill_bronze",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_quill_gold",
+        "bedrock_identifier": "nexum:nexum_trophy_quill_gold",
+        "display_name": "Gold Quill Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_quill_gold",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_quill_silver",
+        "bedrock_identifier": "nexum:nexum_trophy_quill_silver",
+        "display_name": "Silver Quill Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_quill_silver",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_sheaf_bronze",
+        "bedrock_identifier": "nexum:nexum_trophy_sheaf_bronze",
+        "display_name": "Bronze Sheaf Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_sheaf_bronze",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_sheaf_gold",
+        "bedrock_identifier": "nexum:nexum_trophy_sheaf_gold",
+        "display_name": "Gold Sheaf Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_sheaf_gold",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_sheaf_silver",
+        "bedrock_identifier": "nexum:nexum_trophy_sheaf_silver",
+        "display_name": "Silver Sheaf Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_sheaf_silver",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_stump_bronze",
+        "bedrock_identifier": "nexum:nexum_trophy_stump_bronze",
+        "display_name": "Bronze Stump Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_stump_bronze",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_stump_gold",
+        "bedrock_identifier": "nexum:nexum_trophy_stump_gold",
+        "display_name": "Gold Stump Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_stump_gold",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:trophy_stump_silver",
+        "bedrock_identifier": "nexum:nexum_trophy_stump_silver",
+        "display_name": "Silver Stump Trophy",
+        "bedrock_options": {
+          "icon": "nexum_trophy_stump_silver",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:phantom_membrane": [
+      {
+        "type": "definition",
+        "model": "grindcore:imperial_silk",
+        "bedrock_identifier": "nexum:grindcore_imperial_silk",
+        "display_name": "Imperial Silk",
+        "bedrock_options": {
+          "icon": "grindcore_imperial_silk",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:pink_petals": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_petal_moth",
+        "bedrock_identifier": "nexum:grindcore_spirit_petal_moth",
+        "display_name": "Petal Moth",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_petal_moth",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_petal_swirl",
+        "bedrock_identifier": "nexum:nexum_fx_petal_swirl",
+        "display_name": "Effect piece petal swirl",
+        "bedrock_options": {
+          "icon": "nexum_fx_petal_swirl",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:plenty_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:runed_keystone",
+        "bedrock_identifier": "nexum:grindcore_runed_keystone",
+        "display_name": "Runed Keystone",
+        "bedrock_options": {
+          "icon": "grindcore_runed_keystone",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:pointed_dripstone": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_drill_bit",
+        "bedrock_identifier": "nexum:nexum_fx_drill_bit",
+        "display_name": "Effect piece drill bit",
+        "bedrock_options": {
+          "icon": "nexum_fx_drill_bit",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:polished_blackstone_bricks": [
+      {
+        "type": "definition",
+        "model": "grindcore:smiths_forge",
+        "bedrock_identifier": "nexum:grindcore_smiths_forge",
+        "display_name": "Smith's Forge",
+        "bedrock_options": {
+          "icon": "grindcore_smiths_forge",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:prismarine_crystals": [
+      {
+        "type": "definition",
+        "model": "grindcore:gemmed_core",
+        "bedrock_identifier": "nexum:grindcore_gemmed_core",
+        "display_name": "Gemmed Core",
+        "bedrock_options": {
+          "icon": "grindcore_gemmed_core",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:prize_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:crownpetal",
+        "bedrock_identifier": "nexum:grindcore_crownpetal_prize_pottery_sherd",
+        "display_name": "Crownpetal",
+        "bedrock_options": {
+          "icon": "grindcore_crownpetal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t3_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t3_oak_logs_prize_pottery_sherd",
+        "display_name": "Highland Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t3_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:void_shard",
+        "bedrock_identifier": "nexum:grindcore_void_shard",
+        "display_name": "Void Shard",
+        "bedrock_options": {
+          "icon": "grindcore_void_shard",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:quartz": [
+      {
+        "type": "definition",
+        "model": "grindcore:polished_marble",
+        "bedrock_identifier": "nexum:grindcore_polished_marble",
+        "display_name": "Polished Marble",
+        "bedrock_options": {
+          "icon": "grindcore_polished_marble",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:rabbit_foot": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_harvest_hare",
+        "bedrock_identifier": "nexum:grindcore_spirit_harvest_hare",
+        "display_name": "Harvest Hare",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_harvest_hare",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:rabbit_hide": [
+      {
+        "type": "definition",
+        "model": "grindcore:reinforced_cloth",
+        "bedrock_identifier": "nexum:grindcore_reinforced_cloth",
+        "display_name": "Reinforced Cloth",
+        "bedrock_options": {
+          "icon": "grindcore_reinforced_cloth",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:raw_iron": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_ore_golem",
+        "bedrock_identifier": "nexum:grindcore_spirit_ore_golem",
+        "display_name": "Ore Golem",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_ore_golem",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:redstone": [
+      {
+        "type": "definition",
+        "model": "grindcore:conductive_assembly",
+        "bedrock_identifier": "nexum:grindcore_conductive_assembly",
+        "display_name": "Conductive Assembly",
+        "bedrock_options": {
+          "icon": "grindcore_conductive_assembly",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:scrape_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:copper_fittings",
+        "bedrock_identifier": "nexum:grindcore_copper_fittings",
+        "display_name": "Copper Fittings",
+        "bedrock_options": {
+          "icon": "grindcore_copper_fittings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:sheaf_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:flour",
+        "bedrock_identifier": "nexum:grindcore_flour",
+        "display_name": "Flour",
+        "bedrock_options": {
+          "icon": "grindcore_flour",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:shelter_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:marsh_reed",
+        "bedrock_identifier": "nexum:grindcore_marsh_reed_shelter_pottery_sherd",
+        "display_name": "Marsh Reed",
+        "bedrock_options": {
+          "icon": "grindcore_marsh_reed",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:treated_timber",
+        "bedrock_identifier": "nexum:grindcore_treated_timber",
+        "display_name": "Treated Timber",
+        "bedrock_options": {
+          "icon": "grindcore_treated_timber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:skull_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:cindered_skull",
+        "bedrock_identifier": "nexum:grindcore_cindered_skull",
+        "display_name": "Cindered Skull",
+        "bedrock_options": {
+          "icon": "grindcore_cindered_skull",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:duskshade",
+        "bedrock_identifier": "nexum:grindcore_duskshade_skull_pottery_sherd",
+        "display_name": "Duskshade",
+        "bedrock_options": {
+          "icon": "grindcore_duskshade",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:exiled_sovereign_egg",
+        "bedrock_identifier": "nexum:grindcore_exiled_sovereign_egg",
+        "display_name": "Exiled Sovereign Egg",
+        "bedrock_options": {
+          "icon": "grindcore_exiled_sovereign_egg",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:forest_t4_oak_logs",
+        "bedrock_identifier": "nexum:grindcore_forest_t4_oak_logs_skull_pottery_sherd",
+        "display_name": "Ancient Oak Logs",
+        "bedrock_options": {
+          "icon": "grindcore_forest_t4_oak_logs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:snort_pottery_sherd": [
+      {
+        "type": "definition",
+        "model": "grindcore:molten_residue",
+        "bedrock_identifier": "nexum:grindcore_molten_residue",
+        "display_name": "Molten Residue",
+        "bedrock_options": {
+          "icon": "grindcore_molten_residue",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:obsidian_colossus_egg",
+        "bedrock_identifier": "nexum:grindcore_obsidian_colossus_egg",
+        "display_name": "Obsidian Colossus Egg",
+        "bedrock_options": {
+          "icon": "grindcore_obsidian_colossus_egg",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:stick": [
+      {
+        "type": "definition",
+        "model": "grindcore:seasoned_timber",
+        "bedrock_identifier": "nexum:grindcore_seasoned_timber",
+        "display_name": "Seasoned Timber",
+        "bedrock_options": {
+          "icon": "grindcore_seasoned_timber",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:weapon_grip",
+        "bedrock_identifier": "nexum:grindcore_weapon_grip",
+        "display_name": "Weapon Grip",
+        "bedrock_options": {
+          "icon": "grindcore_weapon_grip",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:fx_wood_chip",
+        "bedrock_identifier": "nexum:nexum_fx_wood_chip",
+        "display_name": "Effect piece wood chip",
+        "bedrock_options": {
+          "icon": "nexum_fx_wood_chip",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:stone_hoe": [
+      {
+        "type": "definition",
+        "model": "nexum:hoe_t2",
+        "bedrock_identifier": "nexum:nexum_hoe_t2",
+        "display_name": "Harvester Hoe Tier 2",
+        "bedrock_options": {
+          "icon": "nexum_hoe_t2",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_sword": [
+      {
+        "type": "definition",
+        "model": "nexum:sword_t1",
+        "bedrock_identifier": "nexum:nexum_sword_t1",
+        "display_name": "Copper Sword",
+        "bedrock_options": {
+          "icon": "nexum_sword_t1",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:string": [
+      {
+        "type": "definition",
+        "model": "grindcore:woven_cloth",
+        "bedrock_identifier": "nexum:grindcore_woven_cloth",
+        "display_name": "Woven Cloth",
+        "bedrock_options": {
+          "icon": "grindcore_woven_cloth",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:sweet_berries": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_forage_fox",
+        "bedrock_identifier": "nexum:grindcore_spirit_forage_fox",
+        "display_name": "Forage Fox",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_forage_fox",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:target": [
+      {
+        "type": "definition",
+        "model": "nexum:fx_target_ring",
+        "bedrock_identifier": "nexum:nexum_fx_target_ring",
+        "display_name": "Effect piece target ring",
+        "bedrock_options": {
+          "icon": "nexum_fx_target_ring",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:wheat": [
+      {
+        "type": "definition",
+        "model": "grindcore:spirit_wheat_sprite",
+        "bedrock_identifier": "nexum:grindcore_spirit_wheat_sprite",
+        "display_name": "Wheat Sprite",
+        "bedrock_options": {
+          "icon": "grindcore_spirit_wheat_sprite",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:wooden_hoe": [
+      {
+        "type": "definition",
+        "model": "nexum:hoe_t1",
+        "bedrock_identifier": "nexum:nexum_hoe_t1",
+        "display_name": "Harvester Hoe Tier 1",
+        "bedrock_options": {
+          "icon": "nexum_hoe_t1",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ]
+  }
+}

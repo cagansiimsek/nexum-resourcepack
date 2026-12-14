@@ -1,0 +1,789 @@
+{
+  "resource_pack_name": "nexum",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "grindcore_acc_aether_halo": {
+      "textures": "textures/items/nexum/grindcore_acc_aether_halo"
+    },
+    "grindcore_acc_baker_hat": {
+      "textures": "textures/items/nexum/grindcore_acc_baker_hat"
+    },
+    "grindcore_acc_flower_crown": {
+      "textures": "textures/items/nexum/grindcore_acc_flower_crown"
+    },
+    "grindcore_acc_forest_antlers": {
+      "textures": "textures/items/nexum/grindcore_acc_forest_antlers"
+    },
+    "grindcore_acc_merchant_top_hat": {
+      "textures": "textures/items/nexum/grindcore_acc_merchant_top_hat"
+    },
+    "grindcore_acc_miner_cap": {
+      "textures": "textures/items/nexum/grindcore_acc_miner_cap"
+    },
+    "grindcore_acc_ram_horns": {
+      "textures": "textures/items/nexum/grindcore_acc_ram_horns"
+    },
+    "grindcore_acc_sovereign_crown": {
+      "textures": "textures/items/nexum/grindcore_acc_sovereign_crown"
+    },
+    "grindcore_acc_straw_hat": {
+      "textures": "textures/items/nexum/grindcore_acc_straw_hat"
+    },
+    "grindcore_acc_trapper_hat": {
+      "textures": "textures/items/nexum/grindcore_acc_trapper_hat"
+    },
+    "grindcore_advanced_grip": {
+      "textures": "textures/items/nexum/grindcore_advanced_grip"
+    },
+    "grindcore_ancient_timber": {
+      "textures": "textures/items/nexum/grindcore_ancient_timber"
+    },
+    "grindcore_armour_lining": {
+      "textures": "textures/items/nexum/grindcore_armour_lining"
+    },
+    "grindcore_armour_plate_t1": {
+      "textures": "textures/items/nexum/grindcore_armour_plate_t1"
+    },
+    "grindcore_armour_plate_t2": {
+      "textures": "textures/items/nexum/grindcore_armour_plate_t2"
+    },
+    "grindcore_armour_plate_t3": {
+      "textures": "textures/items/nexum/grindcore_armour_plate_t3"
+    },
+    "grindcore_armour_plate_t4": {
+      "textures": "textures/items/nexum/grindcore_armour_plate_t4"
+    },
+    "grindcore_armourers_forge": {
+      "textures": "textures/items/nexum/grindcore_armourers_forge"
+    },
+    "grindcore_artisan_bread": {
+      "textures": "textures/items/nexum/grindcore_artisan_bread"
+    },
+    "grindcore_ash_core": {
+      "textures": "textures/items/nexum/grindcore_ash_core"
+    },
+    "grindcore_bakers_table": {
+      "textures": "textures/items/nexum/grindcore_bakers_table"
+    },
+    "grindcore_blighted_bone": {
+      "textures": "textures/items/nexum/grindcore_blighted_bone"
+    },
+    "grindcore_carpenters_bench": {
+      "textures": "textures/items/nexum/grindcore_carpenters_bench"
+    },
+    "grindcore_carrot_broth": {
+      "textures": "textures/items/nexum/grindcore_carrot_broth"
+    },
+    "grindcore_cart_patch_kit": {
+      "textures": "textures/items/nexum/grindcore_cart_patch_kit"
+    },
+    "grindcore_carved_obsidian": {
+      "textures": "textures/items/nexum/grindcore_carved_obsidian"
+    },
+    "grindcore_cindered_skull": {
+      "textures": "textures/items/nexum/grindcore_cindered_skull"
+    },
+    "grindcore_clockwork_gear": {
+      "textures": "textures/items/nexum/grindcore_clockwork_gear"
+    },
+    "grindcore_coal_briquette": {
+      "textures": "textures/items/nexum/grindcore_coal_briquette"
+    },
+    "grindcore_conductive_assembly": {
+      "textures": "textures/items/nexum/grindcore_conductive_assembly"
+    },
+    "grindcore_copper_components": {
+      "textures": "textures/items/nexum/grindcore_copper_components"
+    },
+    "grindcore_copper_fittings": {
+      "textures": "textures/items/nexum/grindcore_copper_fittings"
+    },
+    "grindcore_crownmeal": {
+      "textures": "textures/items/nexum/grindcore_crownmeal"
+    },
+    "grindcore_crownpetal": {
+      "textures": "textures/items/nexum/grindcore_crownpetal"
+    },
+    "grindcore_cut_stone": {
+      "textures": "textures/items/nexum/grindcore_cut_stone"
+    },
+    "grindcore_damascus_bar": {
+      "textures": "textures/items/nexum/grindcore_damascus_bar"
+    },
+    "grindcore_dressed_slate": {
+      "textures": "textures/items/nexum/grindcore_dressed_slate"
+    },
+    "grindcore_duskshade": {
+      "textures": "textures/items/nexum/grindcore_duskshade"
+    },
+    "grindcore_embercap": {
+      "textures": "textures/items/nexum/grindcore_embercap"
+    },
+    "grindcore_embercap_meal": {
+      "textures": "textures/items/nexum/grindcore_embercap_meal"
+    },
+    "grindcore_exiled_sovereign_egg": {
+      "textures": "textures/items/nexum/grindcore_exiled_sovereign_egg"
+    },
+    "grindcore_feathered_crest": {
+      "textures": "textures/items/nexum/grindcore_feathered_crest"
+    },
+    "grindcore_field_bandage": {
+      "textures": "textures/items/nexum/grindcore_field_bandage"
+    },
+    "grindcore_fieldmint": {
+      "textures": "textures/items/nexum/grindcore_fieldmint"
+    },
+    "grindcore_flour": {
+      "textures": "textures/items/nexum/grindcore_flour"
+    },
+    "grindcore_foraging_sickle": {
+      "textures": "textures/items/nexum/grindcore_foraging_sickle"
+    },
+    "grindcore_forest_t1_birch_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t1_birch_logs"
+    },
+    "grindcore_forest_t1_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t1_oak_logs"
+    },
+    "grindcore_forest_t2_mangrove_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t2_mangrove_logs"
+    },
+    "grindcore_forest_t2_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t2_oak_logs"
+    },
+    "grindcore_forest_t2_spruce_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t2_spruce_logs"
+    },
+    "grindcore_forest_t3_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t3_oak_logs"
+    },
+    "grindcore_forest_t3_spruce_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t3_spruce_logs"
+    },
+    "grindcore_forest_t4_dark_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t4_dark_oak_logs"
+    },
+    "grindcore_forest_t4_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t4_oak_logs"
+    },
+    "grindcore_forest_t4_pale_oak_logs": {
+      "textures": "textures/items/nexum/grindcore_forest_t4_pale_oak_logs"
+    },
+    "grindcore_forestry_axe": {
+      "textures": "textures/items/nexum/grindcore_forestry_axe"
+    },
+    "grindcore_gemmed_core": {
+      "textures": "textures/items/nexum/grindcore_gemmed_core"
+    },
+    "grindcore_gilded_fittings": {
+      "textures": "textures/items/nexum/grindcore_gilded_fittings"
+    },
+    "grindcore_hardened_grip": {
+      "textures": "textures/items/nexum/grindcore_hardened_grip"
+    },
+    "grindcore_hardened_timber": {
+      "textures": "textures/items/nexum/grindcore_hardened_timber"
+    },
+    "grindcore_heartroot": {
+      "textures": "textures/items/nexum/grindcore_heartroot"
+    },
+    "grindcore_heartroot_wrap": {
+      "textures": "textures/items/nexum/grindcore_heartroot_wrap"
+    },
+    "grindcore_hearty_stew": {
+      "textures": "textures/items/nexum/grindcore_hearty_stew"
+    },
+    "grindcore_imperial_silk": {
+      "textures": "textures/items/nexum/grindcore_imperial_silk"
+    },
+    "grindcore_iron_fittings": {
+      "textures": "textures/items/nexum/grindcore_iron_fittings"
+    },
+    "grindcore_ironbloom": {
+      "textures": "textures/items/nexum/grindcore_ironbloom"
+    },
+    "grindcore_ironbloom_meal": {
+      "textures": "textures/items/nexum/grindcore_ironbloom_meal"
+    },
+    "grindcore_marsh_reed": {
+      "textures": "textures/items/nexum/grindcore_marsh_reed"
+    },
+    "grindcore_masons_bench": {
+      "textures": "textures/items/nexum/grindcore_masons_bench"
+    },
+    "grindcore_mining_pickaxe": {
+      "textures": "textures/items/nexum/grindcore_mining_pickaxe"
+    },
+    "grindcore_minion_farming": {
+      "textures": "textures/items/nexum/grindcore_minion_farming"
+    },
+    "grindcore_minion_forestry": {
+      "textures": "textures/items/nexum/grindcore_minion_forestry"
+    },
+    "grindcore_minion_mining": {
+      "textures": "textures/items/nexum/grindcore_minion_mining"
+    },
+    "grindcore_minion_slaying": {
+      "textures": "textures/items/nexum/grindcore_minion_slaying"
+    },
+    "grindcore_molten_residue": {
+      "textures": "textures/items/nexum/grindcore_molten_residue"
+    },
+    "grindcore_mortar": {
+      "textures": "textures/items/nexum/grindcore_mortar"
+    },
+    "grindcore_obsidian_colossus_egg": {
+      "textures": "textures/items/nexum/grindcore_obsidian_colossus_egg"
+    },
+    "grindcore_pasture_guardian_egg": {
+      "textures": "textures/items/nexum/grindcore_pasture_guardian_egg"
+    },
+    "grindcore_pasture_hide": {
+      "textures": "textures/items/nexum/grindcore_pasture_hide"
+    },
+    "grindcore_pasture_tusk": {
+      "textures": "textures/items/nexum/grindcore_pasture_tusk"
+    },
+    "grindcore_plague_ichor": {
+      "textures": "textures/items/nexum/grindcore_plague_ichor"
+    },
+    "grindcore_plaguebringer_egg": {
+      "textures": "textures/items/nexum/grindcore_plaguebringer_egg"
+    },
+    "grindcore_polished_marble": {
+      "textures": "textures/items/nexum/grindcore_polished_marble"
+    },
+    "grindcore_provision_pack": {
+      "textures": "textures/items/nexum/grindcore_provision_pack"
+    },
+    "grindcore_reinforced_cloth": {
+      "textures": "textures/items/nexum/grindcore_reinforced_cloth"
+    },
+    "grindcore_reinforced_components": {
+      "textures": "textures/items/nexum/grindcore_reinforced_components"
+    },
+    "grindcore_reinforced_frame": {
+      "textures": "textures/items/nexum/grindcore_reinforced_frame"
+    },
+    "grindcore_reinforced_masonry": {
+      "textures": "textures/items/nexum/grindcore_reinforced_masonry"
+    },
+    "grindcore_royal_ledger_desk": {
+      "textures": "textures/items/nexum/grindcore_royal_ledger_desk"
+    },
+    "grindcore_runed_keystone": {
+      "textures": "textures/items/nexum/grindcore_runed_keystone"
+    },
+    "grindcore_saffron_spice": {
+      "textures": "textures/items/nexum/grindcore_saffron_spice"
+    },
+    "grindcore_seasoned_timber": {
+      "textures": "textures/items/nexum/grindcore_seasoned_timber"
+    },
+    "grindcore_shulker_carapace": {
+      "textures": "textures/items/nexum/grindcore_shulker_carapace"
+    },
+    "grindcore_smiths_forge": {
+      "textures": "textures/items/nexum/grindcore_smiths_forge"
+    },
+    "grindcore_sovereign_grip": {
+      "textures": "textures/items/nexum/grindcore_sovereign_grip"
+    },
+    "grindcore_sovereign_relic": {
+      "textures": "textures/items/nexum/grindcore_sovereign_relic"
+    },
+    "grindcore_spirit_bark_squirrel": {
+      "textures": "textures/items/nexum/grindcore_spirit_bark_squirrel"
+    },
+    "grindcore_spirit_battle_hound": {
+      "textures": "textures/items/nexum/grindcore_spirit_battle_hound"
+    },
+    "grindcore_spirit_bounty_raven": {
+      "textures": "textures/items/nexum/grindcore_spirit_bounty_raven"
+    },
+    "grindcore_spirit_ember_drake": {
+      "textures": "textures/items/nexum/grindcore_spirit_ember_drake"
+    },
+    "grindcore_spirit_forage_fox": {
+      "textures": "textures/items/nexum/grindcore_spirit_forage_fox"
+    },
+    "grindcore_spirit_fortune_phoenix": {
+      "textures": "textures/items/nexum/grindcore_spirit_fortune_phoenix"
+    },
+    "grindcore_spirit_gem_beetle": {
+      "textures": "textures/items/nexum/grindcore_spirit_gem_beetle"
+    },
+    "grindcore_spirit_golden_dragon": {
+      "textures": "textures/items/nexum/grindcore_spirit_golden_dragon"
+    },
+    "grindcore_spirit_harvest_hare": {
+      "textures": "textures/items/nexum/grindcore_spirit_harvest_hare"
+    },
+    "grindcore_spirit_ore_golem": {
+      "textures": "textures/items/nexum/grindcore_spirit_ore_golem"
+    },
+    "grindcore_spirit_petal_moth": {
+      "textures": "textures/items/nexum/grindcore_spirit_petal_moth"
+    },
+    "grindcore_spirit_wheat_sprite": {
+      "textures": "textures/items/nexum/grindcore_spirit_wheat_sprite"
+    },
+    "grindcore_spirit_wood_owl": {
+      "textures": "textures/items/nexum/grindcore_spirit_wood_owl"
+    },
+    "grindcore_stone_foundation": {
+      "textures": "textures/items/nexum/grindcore_stone_foundation"
+    },
+    "grindcore_summoners_altar": {
+      "textures": "textures/items/nexum/grindcore_summoners_altar"
+    },
+    "grindcore_treated_timber": {
+      "textures": "textures/items/nexum/grindcore_treated_timber"
+    },
+    "grindcore_void_shard": {
+      "textures": "textures/items/nexum/grindcore_void_shard"
+    },
+    "grindcore_warding_wrap": {
+      "textures": "textures/items/nexum/grindcore_warding_wrap"
+    },
+    "grindcore_weapon_grip": {
+      "textures": "textures/items/nexum/grindcore_weapon_grip"
+    },
+    "grindcore_weavers_loom": {
+      "textures": "textures/items/nexum/grindcore_weavers_loom"
+    },
+    "grindcore_webbed_heart": {
+      "textures": "textures/items/nexum/grindcore_webbed_heart"
+    },
+    "grindcore_wild_fiber": {
+      "textures": "textures/items/nexum/grindcore_wild_fiber"
+    },
+    "grindcore_wooden_framework": {
+      "textures": "textures/items/nexum/grindcore_wooden_framework"
+    },
+    "grindcore_woven_cloth": {
+      "textures": "textures/items/nexum/grindcore_woven_cloth"
+    },
+    "nexum_armour_t1_boots": {
+      "textures": "textures/items/nexum/nexum_armour_t1_boots"
+    },
+    "nexum_armour_t1_chestplate": {
+      "textures": "textures/items/nexum/nexum_armour_t1_chestplate"
+    },
+    "nexum_armour_t1_helmet": {
+      "textures": "textures/items/nexum/nexum_armour_t1_helmet"
+    },
+    "nexum_armour_t1_leggings": {
+      "textures": "textures/items/nexum/nexum_armour_t1_leggings"
+    },
+    "nexum_armour_t2_boots": {
+      "textures": "textures/items/nexum/nexum_armour_t2_boots"
+    },
+    "nexum_armour_t2_chestplate": {
+      "textures": "textures/items/nexum/nexum_armour_t2_chestplate"
+    },
+    "nexum_armour_t2_helmet": {
+      "textures": "textures/items/nexum/nexum_armour_t2_helmet"
+    },
+    "nexum_armour_t2_leggings": {
+      "textures": "textures/items/nexum/nexum_armour_t2_leggings"
+    },
+    "nexum_armour_t3_boots": {
+      "textures": "textures/items/nexum/nexum_armour_t3_boots"
+    },
+    "nexum_armour_t3_chestplate": {
+      "textures": "textures/items/nexum/nexum_armour_t3_chestplate"
+    },
+    "nexum_armour_t3_helmet": {
+      "textures": "textures/items/nexum/nexum_armour_t3_helmet"
+    },
+    "nexum_armour_t3_leggings": {
+      "textures": "textures/items/nexum/nexum_armour_t3_leggings"
+    },
+    "nexum_armour_t4_boots": {
+      "textures": "textures/items/nexum/nexum_armour_t4_boots"
+    },
+    "nexum_armour_t4_chestplate": {
+      "textures": "textures/items/nexum/nexum_armour_t4_chestplate"
+    },
+    "nexum_armour_t4_helmet": {
+      "textures": "textures/items/nexum/nexum_armour_t4_helmet"
+    },
+    "nexum_armour_t4_leggings": {
+      "textures": "textures/items/nexum/nexum_armour_t4_leggings"
+    },
+    "nexum_axe_t1": {
+      "textures": "textures/items/nexum/nexum_axe_t1"
+    },
+    "nexum_axe_t2": {
+      "textures": "textures/items/nexum/nexum_axe_t2"
+    },
+    "nexum_axe_t3": {
+      "textures": "textures/items/nexum/nexum_axe_t3"
+    },
+    "nexum_axe_t4": {
+      "textures": "textures/items/nexum/nexum_axe_t4"
+    },
+    "nexum_bubble_parchment_100_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_1"
+    },
+    "nexum_bubble_parchment_100_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_2"
+    },
+    "nexum_bubble_parchment_100_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_3"
+    },
+    "nexum_bubble_parchment_100_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_4"
+    },
+    "nexum_bubble_parchment_100_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_5"
+    },
+    "nexum_bubble_parchment_100_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_6"
+    },
+    "nexum_bubble_parchment_100_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_7"
+    },
+    "nexum_bubble_parchment_100_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_100_8"
+    },
+    "nexum_bubble_parchment_120_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_1"
+    },
+    "nexum_bubble_parchment_120_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_2"
+    },
+    "nexum_bubble_parchment_120_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_3"
+    },
+    "nexum_bubble_parchment_120_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_4"
+    },
+    "nexum_bubble_parchment_120_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_5"
+    },
+    "nexum_bubble_parchment_120_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_6"
+    },
+    "nexum_bubble_parchment_120_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_7"
+    },
+    "nexum_bubble_parchment_120_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_120_8"
+    },
+    "nexum_bubble_parchment_140_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_1"
+    },
+    "nexum_bubble_parchment_140_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_2"
+    },
+    "nexum_bubble_parchment_140_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_3"
+    },
+    "nexum_bubble_parchment_140_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_4"
+    },
+    "nexum_bubble_parchment_140_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_5"
+    },
+    "nexum_bubble_parchment_140_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_6"
+    },
+    "nexum_bubble_parchment_140_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_7"
+    },
+    "nexum_bubble_parchment_140_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_140_8"
+    },
+    "nexum_bubble_parchment_160_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_1"
+    },
+    "nexum_bubble_parchment_160_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_2"
+    },
+    "nexum_bubble_parchment_160_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_3"
+    },
+    "nexum_bubble_parchment_160_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_4"
+    },
+    "nexum_bubble_parchment_160_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_5"
+    },
+    "nexum_bubble_parchment_160_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_6"
+    },
+    "nexum_bubble_parchment_160_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_7"
+    },
+    "nexum_bubble_parchment_160_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_160_8"
+    },
+    "nexum_bubble_parchment_180_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_1"
+    },
+    "nexum_bubble_parchment_180_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_2"
+    },
+    "nexum_bubble_parchment_180_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_3"
+    },
+    "nexum_bubble_parchment_180_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_4"
+    },
+    "nexum_bubble_parchment_180_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_5"
+    },
+    "nexum_bubble_parchment_180_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_6"
+    },
+    "nexum_bubble_parchment_180_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_7"
+    },
+    "nexum_bubble_parchment_180_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_180_8"
+    },
+    "nexum_bubble_parchment_200_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_1"
+    },
+    "nexum_bubble_parchment_200_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_2"
+    },
+    "nexum_bubble_parchment_200_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_3"
+    },
+    "nexum_bubble_parchment_200_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_4"
+    },
+    "nexum_bubble_parchment_200_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_5"
+    },
+    "nexum_bubble_parchment_200_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_6"
+    },
+    "nexum_bubble_parchment_200_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_7"
+    },
+    "nexum_bubble_parchment_200_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_200_8"
+    },
+    "nexum_bubble_parchment_40_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_1"
+    },
+    "nexum_bubble_parchment_40_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_2"
+    },
+    "nexum_bubble_parchment_40_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_3"
+    },
+    "nexum_bubble_parchment_40_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_4"
+    },
+    "nexum_bubble_parchment_40_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_5"
+    },
+    "nexum_bubble_parchment_40_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_6"
+    },
+    "nexum_bubble_parchment_40_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_7"
+    },
+    "nexum_bubble_parchment_40_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_40_8"
+    },
+    "nexum_bubble_parchment_60_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_1"
+    },
+    "nexum_bubble_parchment_60_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_2"
+    },
+    "nexum_bubble_parchment_60_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_3"
+    },
+    "nexum_bubble_parchment_60_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_4"
+    },
+    "nexum_bubble_parchment_60_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_5"
+    },
+    "nexum_bubble_parchment_60_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_6"
+    },
+    "nexum_bubble_parchment_60_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_7"
+    },
+    "nexum_bubble_parchment_60_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_60_8"
+    },
+    "nexum_bubble_parchment_80_1": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_1"
+    },
+    "nexum_bubble_parchment_80_2": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_2"
+    },
+    "nexum_bubble_parchment_80_3": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_3"
+    },
+    "nexum_bubble_parchment_80_4": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_4"
+    },
+    "nexum_bubble_parchment_80_5": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_5"
+    },
+    "nexum_bubble_parchment_80_6": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_6"
+    },
+    "nexum_bubble_parchment_80_7": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_7"
+    },
+    "nexum_bubble_parchment_80_8": {
+      "textures": "textures/items/nexum/nexum_bubble_parchment_80_8"
+    },
+    "nexum_fx_compass_needle": {
+      "textures": "textures/items/nexum/nexum_fx_compass_needle"
+    },
+    "nexum_fx_drill_bit": {
+      "textures": "textures/items/nexum/nexum_fx_drill_bit"
+    },
+    "nexum_fx_gold_coin": {
+      "textures": "textures/items/nexum/nexum_fx_gold_coin"
+    },
+    "nexum_fx_ground_crack": {
+      "textures": "textures/items/nexum/nexum_fx_ground_crack"
+    },
+    "nexum_fx_halo_ring": {
+      "textures": "textures/items/nexum/nexum_fx_halo_ring"
+    },
+    "nexum_fx_petal_swirl": {
+      "textures": "textures/items/nexum/nexum_fx_petal_swirl"
+    },
+    "nexum_fx_spark_orb": {
+      "textures": "textures/items/nexum/nexum_fx_spark_orb"
+    },
+    "nexum_fx_target_ring": {
+      "textures": "textures/items/nexum/nexum_fx_target_ring"
+    },
+    "nexum_fx_treasure_chest": {
+      "textures": "textures/items/nexum/nexum_fx_treasure_chest"
+    },
+    "nexum_fx_treasure_chest_open": {
+      "textures": "textures/items/nexum/nexum_fx_treasure_chest_open"
+    },
+    "nexum_fx_vein_crown": {
+      "textures": "textures/items/nexum/nexum_fx_vein_crown"
+    },
+    "nexum_fx_wood_chip": {
+      "textures": "textures/items/nexum/nexum_fx_wood_chip"
+    },
+    "nexum_hoe_t1": {
+      "textures": "textures/items/nexum/nexum_hoe_t1"
+    },
+    "nexum_hoe_t2": {
+      "textures": "textures/items/nexum/nexum_hoe_t2"
+    },
+    "nexum_hoe_t3": {
+      "textures": "textures/items/nexum/nexum_hoe_t3"
+    },
+    "nexum_hoe_t4": {
+      "textures": "textures/items/nexum/nexum_hoe_t4"
+    },
+    "nexum_hoe_t5": {
+      "textures": "textures/items/nexum/nexum_hoe_t5"
+    },
+    "nexum_pickaxe_t1": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t1"
+    },
+    "nexum_pickaxe_t2": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t2"
+    },
+    "nexum_pickaxe_t3": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t3"
+    },
+    "nexum_pickaxe_t4": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t4"
+    },
+    "nexum_pickaxe_t5": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t5"
+    },
+    "nexum_pickaxe_t6": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t6"
+    },
+    "nexum_pickaxe_t7": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t7"
+    },
+    "nexum_pickaxe_t8": {
+      "textures": "textures/items/nexum/nexum_pickaxe_t8"
+    },
+    "nexum_sickle_t1": {
+      "textures": "textures/items/nexum/nexum_sickle_t1"
+    },
+    "nexum_sickle_t2": {
+      "textures": "textures/items/nexum/nexum_sickle_t2"
+    },
+    "nexum_sickle_t3": {
+      "textures": "textures/items/nexum/nexum_sickle_t3"
+    },
+    "nexum_sickle_t4": {
+      "textures": "textures/items/nexum/nexum_sickle_t4"
+    },
+    "nexum_sword_t1": {
+      "textures": "textures/items/nexum/nexum_sword_t1"
+    },
+    "nexum_sword_t2": {
+      "textures": "textures/items/nexum/nexum_sword_t2"
+    },
+    "nexum_sword_t3": {
+      "textures": "textures/items/nexum/nexum_sword_t3"
+    },
+    "nexum_sword_t4": {
+      "textures": "textures/items/nexum/nexum_sword_t4"
+    },
+    "nexum_trophy_geode_bronze": {
+      "textures": "textures/items/nexum/nexum_trophy_geode_bronze"
+    },
+    "nexum_trophy_geode_gold": {
+      "textures": "textures/items/nexum/nexum_trophy_geode_gold"
+    },
+    "nexum_trophy_geode_silver": {
+      "textures": "textures/items/nexum/nexum_trophy_geode_silver"
+    },
+    "nexum_trophy_herbs_bronze": {
+      "textures": "textures/items/nexum/nexum_trophy_herbs_bronze"
+    },
+    "nexum_trophy_herbs_gold": {
+      "textures": "textures/items/nexum/nexum_trophy_herbs_gold"
+    },
+    "nexum_trophy_herbs_silver": {
+      "textures": "textures/items/nexum/nexum_trophy_herbs_silver"
+    },
+    "nexum_trophy_quill_bronze": {
+      "textures": "textures/items/nexum/nexum_trophy_quill_bronze"
+    },
+    "nexum_trophy_quill_gold": {
+      "textures": "textures/items/nexum/nexum_trophy_quill_gold"
+    },
+    "nexum_trophy_quill_silver": {
+      "textures": "textures/items/nexum/nexum_trophy_quill_silver"
+    },
+    "nexum_trophy_sheaf_bronze": {
+      "textures": "textures/items/nexum/nexum_trophy_sheaf_bronze"
+    },
+    "nexum_trophy_sheaf_gold": {
+      "textures": "textures/items/nexum/nexum_trophy_sheaf_gold"
+    },
+    "nexum_trophy_sheaf_silver": {
+      "textures": "textures/items/nexum/nexum_trophy_sheaf_silver"
+    },
+    "nexum_trophy_stump_bronze": {
+      "textures": "textures/items/nexum/nexum_trophy_stump_bronze"
+    },
+    "nexum_trophy_stump_gold": {
+      "textures": "textures/items/nexum/nexum_trophy_stump_gold"
+    },
+    "nexum_trophy_stump_silver": {
+      "textures": "textures/items/nexum/nexum_trophy_stump_silver"
+    }
+  }
+}
