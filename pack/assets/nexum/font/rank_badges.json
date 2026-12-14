@@ -1,0 +1,175 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/origin.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/spark.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/flux.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/surge.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/pulse.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/prism.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/zenith.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/apex.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/staff-owner.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/staff-admin.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2A9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/staff-mod.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2AA"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/staff-helper.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2AB"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/staff-builder.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2AC"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-legend.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-mythic.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-kingpin.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-immortal.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-bug-hunter.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-royal-botanist.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B5"
+      ]
+    }
+  ]
+}
