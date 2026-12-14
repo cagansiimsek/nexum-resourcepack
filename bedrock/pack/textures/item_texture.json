@@ -641,6 +641,36 @@
     "nexum_bubble_parchment_80_8": {
       "textures": "textures/items/nexum/nexum_bubble_parchment_80_8"
     },
+    "nexum_decor_anvil_monument": {
+      "textures": "textures/items/nexum/nexum_decor_anvil_monument"
+    },
+    "nexum_decor_brass_lamp": {
+      "textures": "textures/items/nexum/nexum_decor_brass_lamp"
+    },
+    "nexum_decor_brazier": {
+      "textures": "textures/items/nexum/nexum_decor_brazier"
+    },
+    "nexum_decor_orrery": {
+      "textures": "textures/items/nexum/nexum_decor_orrery"
+    },
+    "nexum_decor_postbox": {
+      "textures": "textures/items/nexum/nexum_decor_postbox"
+    },
+    "nexum_decor_signal_bell": {
+      "textures": "textures/items/nexum/nexum_decor_signal_bell"
+    },
+    "nexum_decor_sundial": {
+      "textures": "textures/items/nexum/nexum_decor_sundial"
+    },
+    "nexum_decor_town_clock": {
+      "textures": "textures/items/nexum/nexum_decor_town_clock"
+    },
+    "nexum_decor_water_wheel": {
+      "textures": "textures/items/nexum/nexum_decor_water_wheel"
+    },
+    "nexum_decor_weathervane": {
+      "textures": "textures/items/nexum/nexum_decor_weathervane"
+    },
     "nexum_fx_compass_needle": {
       "textures": "textures/items/nexum/nexum_fx_compass_needle"
     },

@@ -17,12 +17,12 @@
   ],
   "java_version": [
     2,
-    24,
+    25,
     0
   ],
-  "java_item_definitions": 295,
-  "bedrock_entries": 287,
-  "distinct_icons": 269,
+  "java_item_definitions": 305,
+  "bedrock_entries": 297,
+  "distinct_icons": 279,
   "base_items": {
     "minecraft:angler_pottery_sherd": 2,
     "minecraft:archer_pottery_sherd": 2,
@@ -96,7 +96,7 @@
     "minecraft:netherite_sword": 1,
     "minecraft:oak_log": 1,
     "minecraft:oak_sapling": 1,
-    "minecraft:paper": 132,
+    "minecraft:paper": 142,
     "minecraft:phantom_membrane": 1,
     "minecraft:pink_petals": 2,
     "minecraft:plenty_pottery_sherd": 1,
@@ -330,19 +330,19 @@
   ],
   "definitions_without_icon": [],
   "icon_kind_counts": {
-    "3d": 183,
+    "3d": 193,
     "flat": 112
   },
   "bedrock_pack_version": [
     2,
-    24,
+    25,
     1
   ],
-  "models_3d_converted": 179,
+  "models_3d_converted": 189,
   "models_3d_failed": [],
-  "attachables": 179,
-  "cubes_total": 16666,
-  "faces_total": 48609,
+  "attachables": 189,
+  "cubes_total": 17802,
+  "faces_total": 55425,
   "models_with_atlas": 29,
   "faces_without_texture": 0,
   "uv_rotated_faces_unsupported": 0,
@@ -379,7 +379,7 @@
   "check_preview": [
     {
       "label": "trophy",
-      "model": "nexum:trophy_geode_bronze",
+      "model": "nexum:decor_anvil_monument",
       "silhouette_overlap": 1.0,
       "mean_colour_diff_0_255": 0.0
     },

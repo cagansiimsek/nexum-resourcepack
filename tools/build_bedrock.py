@@ -444,6 +444,11 @@ def gather_uses(repo, notes):
         for mid, md in (dec.get("metals") or {}).items():
             add("PAPER", pattern.replace("<shape>", sh["id"]).replace("<metal>", mid), f"{md['name']} {sh['name']} Trophy", "decorations.yml trophies (TrophyDisplays, base PAPER)")
 
+    # Town decorations, 3D shop decor (2026-12-14): decorations.yml shop.<id>.model, shown by TrophyDisplays as PAPER.
+    for sid, sd in (load_yaml(cfg / "decorations.yml").get("shop", {}) or {}).items():
+        if isinstance(sd, dict) and sd.get("model"):
+            add("PAPER", sd["model"], strip_mm(sd.get("name", "")), "decorations.yml shop." + sid + " (TrophyDisplays, base PAPER)")
+
     towns = load_yaml(cfg / "towns.yml")
     desk = None
     def find_desk(node):

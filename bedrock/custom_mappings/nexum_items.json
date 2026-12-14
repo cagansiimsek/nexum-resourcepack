@@ -2667,6 +2667,116 @@
       },
       {
         "type": "definition",
+        "model": "nexum:decor_anvil_monument",
+        "bedrock_identifier": "nexum:nexum_decor_anvil_monument",
+        "display_name": "Smith's Anvil Monument",
+        "bedrock_options": {
+          "icon": "nexum_decor_anvil_monument",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_brass_lamp",
+        "bedrock_identifier": "nexum:nexum_decor_brass_lamp",
+        "display_name": "Brass Street Lamp",
+        "bedrock_options": {
+          "icon": "nexum_decor_brass_lamp",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_brazier",
+        "bedrock_identifier": "nexum:nexum_decor_brazier",
+        "display_name": "Coal Brazier",
+        "bedrock_options": {
+          "icon": "nexum_decor_brazier",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_orrery",
+        "bedrock_identifier": "nexum:nexum_decor_orrery",
+        "display_name": "Brass Orrery",
+        "bedrock_options": {
+          "icon": "nexum_decor_orrery",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_postbox",
+        "bedrock_identifier": "nexum:nexum_decor_postbox",
+        "display_name": "Royal Postbox",
+        "bedrock_options": {
+          "icon": "nexum_decor_postbox",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_signal_bell",
+        "bedrock_identifier": "nexum:nexum_decor_signal_bell",
+        "display_name": "Signal Bell",
+        "bedrock_options": {
+          "icon": "nexum_decor_signal_bell",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_sundial",
+        "bedrock_identifier": "nexum:nexum_decor_sundial",
+        "display_name": "Copper Sundial",
+        "bedrock_options": {
+          "icon": "nexum_decor_sundial",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_town_clock",
+        "bedrock_identifier": "nexum:nexum_decor_town_clock",
+        "display_name": "Town Clock",
+        "bedrock_options": {
+          "icon": "nexum_decor_town_clock",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_water_wheel",
+        "bedrock_identifier": "nexum:nexum_decor_water_wheel",
+        "display_name": "Water Wheel",
+        "bedrock_options": {
+          "icon": "nexum_decor_water_wheel",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:decor_weathervane",
+        "bedrock_identifier": "nexum:nexum_decor_weathervane",
+        "display_name": "Copper Weathervane",
+        "bedrock_options": {
+          "icon": "nexum_decor_weathervane",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "nexum:ornament_automaton",
         "bedrock_identifier": "nexum:nexum_ornament_automaton",
         "display_name": "Clockwork Automaton Figure",
