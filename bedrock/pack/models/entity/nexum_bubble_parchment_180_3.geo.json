@@ -1,0 +1,92 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.nexum_bubble_parchment_180_3",
+    "texture_width": 194,
+    "texture_height": 53,
+    "visible_bounds_width": 6,
+    "visible_bounds_height": 6,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "nexum_z",
+     "pivot": [
+      0,
+      8,
+      0
+     ]
+    },
+    {
+     "name": "nexum_y",
+     "parent": "nexum_z",
+     "pivot": [
+      0,
+      8,
+      0
+     ]
+    },
+    {
+     "name": "nexum_x",
+     "parent": "nexum_y",
+     "pivot": [
+      0,
+      8,
+      0
+     ]
+    },
+    {
+     "name": "nexum_m",
+     "parent": "nexum_x",
+     "pivot": [
+      0,
+      8,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8.0,
+        0.0,
+        0.0
+       ],
+       "size": [
+        16.0,
+        16.0,
+        0.0
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          0.0,
+          0.0
+         ],
+         "uv_size": [
+          194.0,
+          53.0
+         ]
+        },
+        "south": {
+         "uv": [
+          0.0,
+          0.0
+         ],
+         "uv_size": [
+          194.0,
+          53.0
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

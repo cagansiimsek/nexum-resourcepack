@@ -1,0 +1,233 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.nexum_axe_t2.thirdperson_main_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.nexum_axe_t2.thirdperson_off_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.nexum_axe_t2.firstperson_main_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.nexum_axe_t2.firstperson_off_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.nexum_axe_t2.thirdperson_head": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      20.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.nexum_axe_t2.firstperson_head": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      20.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}

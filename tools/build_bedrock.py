@@ -11,7 +11,9 @@ Reads the Java zip (assets/<ns>/items, models, textures; bettermodel is skipped)
   custom_mappings/nexum_items.json       Geyser custom item mappings (format_version 2)
   README.md                              go-live steps for Ops
   report.json                            what was mapped / not mapped (for the report)
-and previews/bedrock-icons.png (a sheet of every icon with its name; written next to bedrock/).
+and previews/bedrock-icons.png (a sheet of every icon with its name) and previews/bedrock-3d-check.png (Java render next to
+the render of the converted geometry); written next to bedrock/. 3D models become pack/models/entity, attachables, animations
+and textures/nexum/3d.
 Output is deterministic. --check rebuilds in memory and fails if the files on disk differ.
 """
 import io
@@ -267,6 +269,11 @@ def render_3d(pack, textures, elements, display):
             k = (fdata.get("rotation", 0) // 90) % 4
             uvc = uvc[k:] + uvc[:k] if k else uvc
             faces.append((fname, corners, uvc, tex, FACE_LIGHT[fname] if shade else 1.0))
+    return raster_faces(faces)
+
+
+def raster_faces(faces):
+    """Rasterise faces already in view space: (name, 4 corners TL TR BR BL, 4 uv corners (0..16), texture, light)."""
     if not faces:
         return Image.new("RGBA", (8, 8), (0, 0, 0, 0))
     allp = np.array([c for fc in faces for c in fc[1]])
@@ -458,6 +465,233 @@ def bubble_uses(pack_ids):
     return out
 
 
+# ---------------------------------------------------------------- 3D: Java elements -> Bedrock geometry + attachable
+# Conventions (after Kas-tle's java2bedrock; the numbers below were NOT verified in a Bedrock client, see README):
+#   Bedrock x = 8 - java x (mirrored), y = java y, z = java z - 8; cube origin = [8 - to_x, from_y, from_z - 8].
+#   Java face east/west swap names; up/down faces take their uv from the opposite corner (both axes flipped).
+#   Element/display rotation [rx, ry, rz] -> Bedrock [-rx, -ry, rz].
+BEDROCK_REV = 1  # added to the Java patch number for the Bedrock pack version (clients re-download only on a new version)
+FACE_JAVA_TO_BEDROCK = {"north": "north", "south": "south", "east": "west", "west": "east", "up": "up", "down": "down"}
+BEDROCK_FACE = {  # normal, u direction, v direction (Bedrock model space), per Bedrock per-face uv
+    "north": ((0, 0, -1), (1, 0, 0), (0, -1, 0)),
+    "south": ((0, 0, 1), (-1, 0, 0), (0, -1, 0)),
+    "east": ((1, 0, 0), (0, 0, 1), (0, -1, 0)),
+    "west": ((-1, 0, 0), (0, 0, -1), (0, -1, 0)),
+    "up": ((0, 1, 0), (1, 0, 0), (0, 0, -1)),
+    "down": ((0, -1, 0), (1, 0, 0), (0, 0, 1)),
+}
+BEDROCK_TO_JAVA_FACE = {v: k for k, v in FACE_JAVA_TO_BEDROCK.items()}
+PIVOT = [0, 8, 0]  # model centre in Bedrock space (java 8,8,8)
+# where the model centre goes per context (Bedrock pixels). Hands: centre on the hand origin. Head slot: centre of the head.
+BASE_POS = {"hand": [0, -8, 0], "head": [0, 20, 0]}
+ANIM_CTX = {  # animation name -> (java display key, base position kind)
+    "thirdperson_main_hand": ("thirdperson_righthand", "hand"),
+    "thirdperson_off_hand": ("thirdperson_lefthand", "hand"),
+    "firstperson_main_hand": ("firstperson_righthand", "hand"),
+    "firstperson_off_hand": ("firstperson_lefthand", "hand"),
+    "thirdperson_head": (None, "head"),
+    "firstperson_head": (None, "head"),
+}
+
+
+def r4(v):
+    return round(float(v), 4) + 0.0
+
+
+def head_context(source):
+    """The Java display context the plugin renders an item with (decides the transform used in the Bedrock head slot)."""
+    if "HatDisplays" in source:
+        return "head"
+    if source.startswith("pets.yml"):
+        return "none"  # SpiritDisplays uses ItemDisplayTransform.NONE
+    if "Displays" in source or "DisplayPieces" in source or "ErrandBubbles" in source:
+        return "fixed"
+    return "head"
+
+
+def convert_model(pack, textures, elements):
+    """Java elements -> (Bedrock geometry body without identifier, atlas image, stats)."""
+    order = []
+    for el in elements:
+        for fname, fd in el.get("faces", {}).items():
+            t = tex_lookup(textures, fd.get("texture", ""))
+            if t and pack.texture(t) is not None and t not in order:
+                order.append(t)
+    if not order:
+        return None, None, {"error": "no usable texture"}
+    imgs = [pack.texture(t) for t in order]
+    aw, ah = max(i.size[0] for i in imgs), sum(i.size[1] for i in imgs)
+    if len(imgs) == 1:
+        atlas, yoff = imgs[0], {order[0]: 0}
+    else:
+        atlas = Image.new("RGBA", (aw, ah), (0, 0, 0, 0))
+        yoff, y = {}, 0
+        for t, im in zip(order, imgs):
+            atlas.paste(im, (0, y))
+            yoff[t] = y
+            y += im.size[1]
+    stats = {"cubes": 0, "faces": 0, "faces_without_texture": 0, "atlas_textures": len(order)}
+    cubes = []
+    for el in elements:
+        f = [float(v) for v in el["from"]]
+        t = [float(v) for v in el["to"]]
+        cube_rot = None
+        pivot = None
+        erot = el.get("rotation")
+        if erot and erot.get("angle"):
+            ang = float(erot["angle"])
+            o = [float(v) for v in erot.get("origin", [8, 8, 8])]
+            ax = "xyz".index(erot["axis"])
+            if erot.get("rescale"):
+                k = 1.0 / math.cos(math.radians(ang))
+                for i in range(3):
+                    if i != ax:
+                        f[i] = o[i] + (f[i] - o[i]) * k
+                        t[i] = o[i] + (t[i] - o[i]) * k
+                stats["rescaled"] = stats.get("rescaled", 0) + 1
+            cube_rot = [0.0, 0.0, 0.0]
+            cube_rot[ax] = r4(-ang if ax < 2 else ang)
+            pivot = [r4(8 - o[0]), r4(o[1]), r4(o[2] - 8)]
+        uv = {}
+        for fname, fd in el.get("faces", {}).items():
+            if fname not in FACE_JAVA_TO_BEDROCK:
+                continue
+            tid = tex_lookup(textures, fd.get("texture", ""))
+            im = pack.texture(tid) if tid else None
+            if im is None:
+                stats["faces_without_texture"] += 1
+                continue
+            u1, v1, u2, v2 = fd.get("uv") or default_uv(fname, f, t)
+            tw, th = im.size
+            px1, px2 = u1 / 16.0 * tw, u2 / 16.0 * tw
+            py1, py2 = v1 / 16.0 * th + yoff[tid], v2 / 16.0 * th + yoff[tid]
+            if fd.get("rotation", 0) % 360:
+                stats["uv_rotated_faces_unsupported"] = stats.get("uv_rotated_faces_unsupported", 0) + 1
+            if fname in ("up", "down"):
+                entry = {"uv": [r4(px2), r4(py2)], "uv_size": [r4(px1 - px2), r4(py1 - py2)]}
+            else:
+                entry = {"uv": [r4(px1), r4(py1)], "uv_size": [r4(px2 - px1), r4(py2 - py1)]}
+            uv[FACE_JAVA_TO_BEDROCK[fname]] = entry
+            stats["faces"] += 1
+        if not uv:
+            continue
+        cube = {"origin": [r4(8 - t[0]), r4(f[1]), r4(f[2] - 8)], "size": [r4(t[0] - f[0]), r4(t[1] - f[1]), r4(t[2] - f[2])]}
+        if cube_rot:
+            cube["pivot"] = pivot
+            cube["rotation"] = cube_rot
+        cube["uv"] = {k: uv[k] for k in sorted(uv)}
+        cubes.append(cube)
+        stats["cubes"] += 1
+    if not cubes:
+        return None, None, {"error": "no faces"}
+    reach = 0.0
+    for c in cubes:
+        reach = max(reach, abs(c["origin"][0]), abs(c["origin"][0] + c["size"][0]), abs(c["origin"][2]), abs(c["origin"][2] + c["size"][2]),
+                    abs(c["origin"][1] - 8), abs(c["origin"][1] + c["size"][1] - 8))
+    vb = int(math.ceil(2 * reach * 1.5 / 16.0)) + 4
+    bones = [{"name": "nexum_z", "pivot": PIVOT}, {"name": "nexum_y", "parent": "nexum_z", "pivot": PIVOT},
+             {"name": "nexum_x", "parent": "nexum_y", "pivot": PIVOT},
+             {"name": "nexum_m", "parent": "nexum_x", "pivot": PIVOT, "cubes": cubes}]
+    body = {"texture_width": atlas.size[0], "texture_height": atlas.size[1], "visible_bounds_width": vb, "visible_bounds_height": vb,
+            "visible_bounds_offset": [0, 1, 0]}
+    stats["atlas_size"] = list(atlas.size)
+    return {"body": body, "bones": bones}, atlas, stats
+
+
+def geometry_json(identifier, conv):
+    desc = {"identifier": "geometry." + identifier}
+    desc.update(conv["body"])
+    return {"format_version": "1.12.0", "minecraft:geometry": [{"description": desc, "bones": conv["bones"]}]}
+
+
+def display_transform(display, ctx):
+    d = display.get(ctx) or {}
+    rot = d.get("rotation") or [0, 0, 0]
+    tr = d.get("translation") or [0, 0, 0]
+    sc = d.get("scale") or [1, 1, 1]
+    return rot, tr, sc
+
+
+def animation_json(display, head_ctx):
+    anims = {}
+    for name, (jctx, kind) in ANIM_CTX.items():
+        if kind == "head":
+            jctx = None if head_ctx == "none" else head_ctx
+        rot, tr, sc = display_transform(display, jctx) if jctx else ([0, 0, 0], [0, 0, 0], [1, 1, 1])
+        base = BASE_POS[kind]
+        pos = [r4(-tr[0] + base[0]), r4(tr[1] + base[1]), r4(tr[2] + base[2])]
+        anims[name] = {"loop": True, "bones": {
+            "nexum_z": {"position": pos, "rotation": [0, 0, r4(rot[2])]},
+            "nexum_y": {"rotation": [0, r4(-rot[1]), 0]},
+            "nexum_x": {"rotation": [r4(-rot[0]), 0, 0]},
+            "nexum_m": {"scale": [r4(s) for s in sc]},
+        }}
+    return anims
+
+
+def attachable_json(ident, geo_key, anim_prefix):
+    names = {n: f"animation.{anim_prefix}.{n}" for n in ANIM_CTX}
+    return {"format_version": "1.10.0", "minecraft:attachable": {"description": {
+        "identifier": ident,
+        "materials": {"default": "entity_alphatest", "enchanted": "entity_alphatest_glint"},
+        "textures": {"default": f"textures/nexum/3d/{geo_key}", "enchanted": "textures/misc/enchanted_item_glint"},
+        "geometry": {"default": "geometry." + geo_key},
+        "animations": names,
+        "scripts": {
+            "pre_animation": ["v.main_hand = c.item_slot == 'main_hand';", "v.off_hand = c.item_slot == 'off_hand';", "v.head = c.item_slot == 'head';"],
+            "animate": [
+                {"thirdperson_main_hand": "v.main_hand && !c.is_first_person"},
+                {"thirdperson_off_hand": "v.off_hand && !c.is_first_person"},
+                {"thirdperson_head": "v.head && !c.is_first_person"},
+                {"firstperson_main_hand": "v.main_hand && c.is_first_person"},
+                {"firstperson_off_hand": "v.off_hand && c.is_first_person"},
+                {"firstperson_head": "c.is_first_person && v.head"},
+            ],
+        },
+        "render_controllers": ["controller.render.item_default"],
+    }}}
+
+
+def render_bedrock(geo, atlas, view):
+    """Draw a Bedrock geometry json (cubes with per-face uv) with its own face rules, in the same view as render_3d."""
+    desc = geo["minecraft:geometry"][0]["description"]
+    tw, th = desc["texture_width"], desc["texture_height"]
+    faces = []
+    for bone in geo["minecraft:geometry"][0]["bones"]:
+        for cube in bone.get("cubes", []):
+            o = np.array(cube["origin"], dtype=float)
+            s = np.array(cube["size"], dtype=float)
+            rot = cube.get("rotation")
+            for fname, fd in cube["uv"].items():
+                n, ud, vd = (np.array(a, dtype=float) for a in BEDROCK_FACE[fname])
+                start = np.zeros(3)
+                for i in range(3):
+                    if n[i] > 0 or ud[i] < 0 or vd[i] < 0:
+                        start[i] = o[i] + s[i]
+                    else:
+                        start[i] = o[i]
+                lu, lv = float(np.abs(ud) @ s), float(np.abs(vd) @ s)
+                corners = [start, start + ud * lu, start + ud * lu + vd * lv, start + vd * lv]
+                if rot:
+                    pv = np.array(cube["pivot"], dtype=float)
+                    # Bedrock rotation sense implied by [-rx,-ry,rz]: x and z negative-handed, y positive, in mirrored space
+                    r = axis_rot("x", -rot[0]) @ axis_rot("y", rot[1]) @ axis_rot("z", -rot[2])
+                    corners = [r @ (c - pv) + pv for c in corners]
+                    n = r @ n
+                jc = [np.array([8 - c[0], c[1], c[2] + 8]) for c in corners]
+                jn = np.array([-n[0], n[1], n[2]])
+                vc = [view @ (c - 8.0) for c in jc]
+                vn = view @ jn
+                if vn[2] <= 1e-6:
+                    continue
+                (u0, v0), (du, dv) = fd["uv"], fd["uv_size"]
+                uvc = [(u0 / tw * 16, v0 / th * 16), ((u0 + du) / tw * 16, v0 / th * 16),
+                       ((u0 + du) / tw * 16, (v0 + dv) / th * 16), (u0 / tw * 16, (v0 + dv) / th * 16)]
+                jname = BEDROCK_TO_JAVA_FACE[fname]
+                faces.append((jname, vc, uvc, atlas, FACE_LIGHT[jname]))
+    return raster_faces(faces)
+
+
 # ---------------------------------------------------------------- build
 def ident_for(item_id):
     ns, path = item_id.split(":", 1)
@@ -496,7 +730,7 @@ def build(java_zip, repo):
         seen.add(key)
         by_model.setdefault(model, []).append((base, name, source))
 
-    mapped, unmapped_config = [], []
+    mapped, unmapped_config, variants = [], [], []
     mapping = {}
     for model in sorted(by_model):
         if model not in icons:
@@ -517,6 +751,7 @@ def build(java_zip, repo):
             }
             mapping.setdefault(base, []).append(entry)
             mapped.append((model, base, ident))
+            variants.append((model, base, ident, source))
     for base in mapping:
         mapping[base].sort(key=lambda e: e["model"])
     idents = [e["bedrock_identifier"] for v in mapping.values() for e in v]
@@ -528,17 +763,18 @@ def build(java_zip, repo):
     # files
     out = {}
     version = pack.version
+    pack_version = [version[0], version[1], version[2] + BEDROCK_REV]
     hdr, mod = str(uuid.uuid5(UUID_NS, "nexum-bedrock-header")), str(uuid.uuid5(UUID_NS, "nexum-bedrock-resources"))
     manifest = {
         "format_version": 2,
         "header": {
             "name": "Nexum Items",
-            "description": "Nexum custom item icons for Bedrock (built from the Java pack v%d.%d.%d)" % tuple(version),
+            "description": "Nexum custom item icons and 3D models for Bedrock (built from the Java pack v%d.%d.%d)" % tuple(version),
             "uuid": hdr,
-            "version": version,
+            "version": pack_version,
             "min_engine_version": [1, 21, 0],
         },
-        "modules": [{"type": "resources", "uuid": mod, "version": version, "description": "Nexum item icons"}],
+        "modules": [{"type": "resources", "uuid": mod, "version": pack_version, "description": "Nexum item icons and 3D models"}],
     }
     out["pack/manifest.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
     icon_png = io.BytesIO()
@@ -557,6 +793,36 @@ def build(java_zip, repo):
         tex_data[key] = {"textures": f"textures/items/nexum/{key}"}
     out["pack/textures/item_texture.json"] = (json.dumps({"resource_pack_name": "nexum", "texture_name": "atlas.items", "texture_data": tex_data}, indent=2) + "\n").encode()
 
+    # 3D: one geometry + texture per 3D model, one attachable + animation file per Geyser identifier
+    convs, conv_fail, geo_stats = {}, [], {}
+    for model in sorted(used_models):
+        if kinds.get(model) != "3d":
+            continue
+        textures, elements, display, _, _ = resolve_model(pack, definition_model(defs[model]["model"], [], model))
+        conv, atlas, st = convert_model(pack, textures, elements)
+        if conv is None:
+            conv_fail.append((model, st.get("error")))
+            continue
+        key = ident_for(model).split(":")[1]
+        geo = geometry_json(key, conv)
+        out[f"pack/models/entity/{key}.geo.json"] = (json.dumps(geo, indent=1) + "\n").encode()
+        buf = io.BytesIO()
+        atlas.save(buf, "PNG")
+        out[f"pack/textures/nexum/3d/{key}.png"] = buf.getvalue()
+        convs[model] = (key, display, geo, atlas, (textures, elements, display))
+        geo_stats[model] = st
+    attachables = 0
+    for model, base, ident, source in sorted(variants, key=lambda v: v[2]):
+        if model not in convs:
+            continue
+        key, display = convs[model][:2]
+        akey = ident.split(":", 1)[1]
+        prefix = akey
+        anims = animation_json(display, head_context(source))
+        out[f"pack/animations/{akey}.animation.json"] = (json.dumps({"format_version": "1.8.0", "animations": {f"animation.{prefix}.{n}": a for n, a in anims.items()}}, indent=1) + "\n").encode()
+        out[f"pack/attachables/{akey}.attachable.json"] = (json.dumps(attachable_json(ident, key, prefix), indent=1) + "\n").encode()
+        attachables += 1
+
     mappings = {"format_version": 2, "items": {b: mapping[b] for b in sorted(mapping)}}
     out["custom_mappings/nexum_items.json"] = (json.dumps(mappings, indent=2, ensure_ascii=False) + "\n").encode()
 
@@ -571,7 +837,9 @@ def build(java_zip, repo):
     out["nexum-bedrock.mcpack"] = zbuf.getvalue()
 
     # preview
-    out_preview = preview_sheet(sorted(used_models), icons)
+    out_preview = {"bedrock-icons.png": preview_sheet(sorted(used_models), icons)}
+    check_png, check_stats = check_sheet(pack, convs, variants)
+    out_preview["bedrock-3d-check.png"] = check_png
 
     report.update({
         "java_version": version,
@@ -583,10 +851,72 @@ def build(java_zip, repo):
         "config_models_without_java_definition": unmapped_config,
         "definitions_without_icon": missing_icons,
         "icon_kind_counts": {k: list(kinds.values()).count(k) for k in sorted(set(kinds.values()))},
+        "bedrock_pack_version": pack_version,
+        "models_3d_converted": len(convs),
+        "models_3d_failed": [list(x) for x in conv_fail],
+        "attachables": attachables,
+        "cubes_total": sum(st["cubes"] for st in geo_stats.values()),
+        "faces_total": sum(st["faces"] for st in geo_stats.values()),
+        "models_with_atlas": sum(1 for st in geo_stats.values() if st["atlas_textures"] > 1),
+        "faces_without_texture": sum(st["faces_without_texture"] for st in geo_stats.values()),
+        "uv_rotated_faces_unsupported": sum(st.get("uv_rotated_faces_unsupported", 0) for st in geo_stats.values()),
+        "rescaled_elements": sum(st.get("rescaled", 0) for st in geo_stats.values()),
+        "largest_models_by_cubes": sorted(([m, st["cubes"]] for m, st in geo_stats.items()), key=lambda x: (-x[1], x[0]))[:5],
+        "largest_atlas": max(([m, st["atlas_size"]] for m, st in geo_stats.items()), key=lambda x: (x[1][0] * x[1][1], x[0])),
+        "check_preview": check_stats,
     })
     out["report.json"] = (json.dumps(report, indent=2) + "\n").encode()
-    out["README.md"] = readme(version, len(idents), len(used_models)).encode()
+    out["README.md"] = readme(version, pack_version, len(idents), len(used_models), len(convs), attachables).encode()
     return out, out_preview
+
+
+CHECK_PICKS = [("trophy", "decorations.yml"), ("ledger desk", "towns.yml"), ("hat", "cosmetics.yml"),
+               ("pickaxe", "mining.yml pickaxe"), ("spirit", "pets.yml"), ("fx piece", "effects.yml")]
+
+
+def gui_view(elements, display):
+    rot = display.get("gui", {}).get("rotation")
+    if rot is None:
+        zspan = max(e["to"][2] for e in elements) - min(e["from"][2] for e in elements)
+        rot = [0, 0, 0] if zspan < 2 else [30, 225, 0]
+    return rot_matrix(*rot)
+
+
+def check_sheet(pack, convs, variants):
+    """Java render next to the render of the converted Bedrock geometry, for one model per group."""
+    picks = []
+    for label, prefix in CHECK_PICKS:
+        for model, base, ident, source in sorted(variants, key=lambda v: v[0]):
+            if source.startswith(prefix) and model in convs and all(model != p[1] for p in picks):
+                picks.append((label, model))
+                break
+    cell = 240
+    sheet = Image.new("RGBA", (3 * 2 * cell, 2 * (cell + 22)), (54, 56, 64, 255))
+    d = ImageDraw.Draw(sheet)
+    font = ImageFont.load_default()
+    stats = []
+    for i, (label, model) in enumerate(picks):
+        textures, elements, display = convs[model][4]
+        key, _, geo, atlas = convs[model][:4]
+        java_img = render_3d(pack, textures, elements, display)
+        bed_img = render_bedrock(geo, atlas, gui_view(elements, display))
+        ja = np.asarray(java_img)[..., 3] > 8
+        ba = np.asarray(bed_img)[..., 3] > 8
+        union = int((ja | ba).sum())
+        iou = round(float((ja & ba).sum()) / union, 4) if union else 1.0
+        both = ja & ba
+        diff = float(np.abs(np.asarray(java_img)[..., :3].astype(float) - np.asarray(bed_img)[..., :3].astype(float))[both].mean()) if both.any() else 0.0
+        stats.append({"label": label, "model": model, "silhouette_overlap": iou, "mean_colour_diff_0_255": round(diff, 2)})
+        x, y = (i % 3) * 2 * cell, (i // 3) * (cell + 22)
+        for j, im in enumerate((java_img, bed_img)):
+            bbox = Image.new("RGBA", (400, 400), (0, 0, 0, 0))
+            bbox.alpha_composite(im, (0, 0))
+            sheet.alpha_composite(bbox.resize((cell, cell), Image.LANCZOS), (x + j * cell, y + 14))
+        d.text((x + 4, y + 2), f"{label}: Java (left) | Bedrock geometry (right)  overlap {iou:.3f}", fill=(235, 235, 235, 255), font=font)
+        d.text((x + 4, y + cell + 12 - 10), model.split(":", 1)[1][:60], fill=(190, 190, 190, 255), font=font)
+    buf = io.BytesIO()
+    sheet.convert("RGB").save(buf, "PNG")
+    return buf.getvalue(), stats
 
 
 def preview_sheet(models, icons):
@@ -607,12 +937,13 @@ def preview_sheet(models, icons):
     return buf.getvalue()
 
 
-def readme(version, entries, icons):
+def readme(version, pack_version, entries, icons, models3d, attachables):
     v = "%d.%d.%d" % tuple(version)
+    bv = "%d.%d.%d" % tuple(pack_version)
     return f"""# Nexum Bedrock pack (generated)
 
-Built by `tools/build_bedrock.py` from the Java pack v{v}. {entries} Geyser item mappings, {icons} icons.
-Do not edit by hand: re-run the tool after each new Java pack.
+Built by `tools/build_bedrock.py` from the Java pack v{v} (Bedrock pack version {bv}). {entries} Geyser item mappings,
+{icons} icons, {models3d} 3D models ({attachables} attachables). Do not edit by hand: re-run the tool after each new Java pack.
 
     python3 -I tools/build_bedrock.py releases/SkyGrind-Combined-Assets-1.21.4-1.21.11-v{v}.zip <path to the Skygrind repo>
 
@@ -621,12 +952,34 @@ Do not edit by hand: re-run the tool after each new Java pack.
 1. Copy `nexum-bedrock.mcpack` to `plugins/Geyser-Spigot/packs/` on the server.
 2. Copy `custom_mappings/nexum_items.json` to `plugins/Geyser-Spigot/custom_mappings/` (create the folder if missing).
 3. `config.yml` of Geyser needs `enable-custom-content: true` (it is already set).
-4. Restart the server (Geyser reads packs and mappings at start only).
-5. Check the Geyser log: no "Failed to load custom item" lines. Join from Bedrock and look at a custom item.
+4. Download the extension GeyserDisplayEntity (id `geyserdisplayentity`, version 1.0.14, Geyser API 2.12, AGPL) from the
+   GitHub releases page of that project and put the jar in `plugins/Geyser-Spigot/extensions/` (create the folder if missing).
+5. Restart the server (Geyser reads packs, mappings and extensions at start only).
+6. Check the Geyser log: no "Failed to load custom item" lines and the extension is listed as loaded. Join from Bedrock and
+   look at a trophy, the ledger desk, a hat and a held pickaxe (see "Check in game" below).
 
-A new Java pack version gives a new Bedrock pack version (same pack identity), so Bedrock clients download the update.
-Stage 1 gives every custom item its own icon and name. It does not add 3D models, armour looks or animations on Bedrock.
-`report.json` lists what was mapped and what was not.
+A new build gets a new Bedrock pack version (Java patch number + {BEDROCK_REV}, same pack identity), so Bedrock clients download
+the update. Bump `BEDROCK_REV` in the tool when only the Bedrock side changed.
+
+## What Bedrock players see
+
+- Every custom item keeps its flat icon in inventories, chests and menus (stage 1).
+- The {models3d} Java models made of elements also get a real 3D look through an attachable: held in the main or off hand
+  (first and third person) and, with the GeyserDisplayEntity extension, as item displays in the world (trophies, ledger desk,
+  hats, effect pieces, spirits, speech-bubble parchment items). Display transforms from the Java model are copied into the
+  animations; the head-slot animation uses the display context the plugin uses (fixed for displays, head for hats, none for spirits).
+- Models with several textures get one stitched texture each (stacked top to bottom).
+- Not converted: text displays (the speech-bubble text lines), BetterModel boss models, armour trims or animations of items.
+  Light emission (glowing parts) of Java elements is dropped.
+
+## Check in game (not verified without a Bedrock client)
+
+The geometry, uv and rotation conversion follows the java2bedrock rules (mirror x, swap east/west, flip up/down uv). The
+numbers that place a model (`BASE_POS` in the tool: head slot centre, hand centre) are best guesses. If a model sits too high
+or low in the head slot or in the hand, change `BASE_POS` once, bump `BEDROCK_REV`, rebuild. `previews/bedrock-3d-check.png`
+shows the converted geometry drawn back from the Bedrock json next to the Java render.
+
+`report.json` lists what was mapped and converted and what was not.
 """
 
 
@@ -636,9 +989,10 @@ def write_outputs(root, out, preview):
         p = root / "bedrock" / rel
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(data)
-    pv = root / "previews" / "bedrock-icons.png"
-    pv.parent.mkdir(parents=True, exist_ok=True)
-    pv.write_bytes(preview)
+    for name, data in preview.items():
+        pv = root / "previews" / name
+        pv.parent.mkdir(parents=True, exist_ok=True)
+        pv.write_bytes(data)
 
 
 def check_outputs(root, out, preview):
@@ -648,9 +1002,10 @@ def check_outputs(root, out, preview):
         p = root / "bedrock" / rel
         if not p.exists() or p.read_bytes() != data:
             bad.append(str(p))
-    pv = root / "previews" / "bedrock-icons.png"
-    if not pv.exists() or pv.read_bytes() != preview:
-        bad.append(str(pv))
+    for name, data in preview.items():
+        pv = root / "previews" / name
+        if not pv.exists() or pv.read_bytes() != data:
+            bad.append(str(pv))
     return bad
 
 

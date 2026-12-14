@@ -332,5 +332,86 @@
   "icon_kind_counts": {
     "3d": 175,
     "flat": 112
-  }
+  },
+  "bedrock_pack_version": [
+    2,
+    23,
+    1
+  ],
+  "models_3d_converted": 171,
+  "models_3d_failed": [],
+  "attachables": 171,
+  "cubes_total": 16532,
+  "faces_total": 47805,
+  "models_with_atlas": 29,
+  "faces_without_texture": 0,
+  "uv_rotated_faces_unsupported": 0,
+  "rescaled_elements": 0,
+  "largest_models_by_cubes": [
+    [
+      "nexum:pickaxe_t4",
+      704
+    ],
+    [
+      "nexum:fx_treasure_chest_open",
+      633
+    ],
+    [
+      "nexum:pickaxe_t7",
+      622
+    ],
+    [
+      "nexum:fx_spark_orb",
+      621
+    ],
+    [
+      "nexum:axe_t3",
+      614
+    ]
+  ],
+  "largest_atlas": [
+    "nexum:trophy_stump_silver",
+    [
+      256,
+      256
+    ]
+  ],
+  "check_preview": [
+    {
+      "label": "trophy",
+      "model": "nexum:trophy_geode_bronze",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    },
+    {
+      "label": "ledger desk",
+      "model": "grindcore:royal_ledger_desk",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    },
+    {
+      "label": "hat",
+      "model": "grindcore:acc_aether_halo",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    },
+    {
+      "label": "pickaxe",
+      "model": "nexum:pickaxe_t1",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    },
+    {
+      "label": "spirit",
+      "model": "grindcore:spirit_bark_squirrel",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    },
+    {
+      "label": "fx piece",
+      "model": "nexum:fx_compass_needle",
+      "silhouette_overlap": 1.0,
+      "mean_colour_diff_0_255": 0.0
+    }
+  ]
 }
