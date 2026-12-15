@@ -170,6 +170,33 @@
       "chars": [
         "\uE2B5"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/alpha-tester.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/beta-tester.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/bilkent.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B8"
+      ]
     }
   ]
 }
