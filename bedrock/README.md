@@ -1,9 +1,9 @@
 # Nexum Bedrock pack (generated)
 
-Built by `tools/build_bedrock.py` from the Java pack v2.25.0 (Bedrock pack version 2.25.1). 297 Geyser item mappings,
-279 icons, 189 3D models (189 attachables). Do not edit by hand: re-run the tool after each new Java pack.
+Built by `tools/build_bedrock.py` from the Java pack v2.26.0 (Bedrock pack version 2.26.1). 307 Geyser item mappings,
+289 icons, 199 3D models (199 attachables). Do not edit by hand: re-run the tool after each new Java pack.
 
-    python3 -I tools/build_bedrock.py releases/SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.25.0.zip <path to the Skygrind repo>
+    python3 -I tools/build_bedrock.py releases/SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.26.0.zip <path to the Skygrind repo>
 
 ## Go-live steps (Ops)
 
@@ -22,7 +22,7 @@ the update. Bump `BEDROCK_REV` in the tool when only the Bedrock side changed.
 ## What Bedrock players see
 
 - Every custom item keeps its flat icon in inventories, chests and menus (stage 1).
-- The 189 Java models made of elements also get a real 3D look through an attachable: held in the main or off hand
+- The 199 Java models made of elements also get a real 3D look through an attachable: held in the main or off hand
   (first and third person) and, with the GeyserDisplayEntity extension, as item displays in the world (trophies, ledger desk,
   hats, effect pieces, spirits, speech-bubble parchment items). Display transforms from the Java model are copied into the
   animations; the head-slot animation uses the display context the plugin uses (fixed for displays, head for hats, none for spirits).

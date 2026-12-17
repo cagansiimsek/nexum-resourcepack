@@ -121,6 +121,19 @@
         }
       }
     ],
+    "minecraft:blast_furnace": [
+      {
+        "type": "definition",
+        "model": "grindcore:tinkers_foundry",
+        "bedrock_identifier": "nexum:grindcore_tinkers_foundry",
+        "display_name": "Tinker's Foundry",
+        "bedrock_options": {
+          "icon": "grindcore_tinkers_foundry",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
     "minecraft:blaze_powder": [
       {
         "type": "definition",
@@ -265,6 +278,19 @@
         }
       }
     ],
+    "minecraft:brewing_stand": [
+      {
+        "type": "definition",
+        "model": "grindcore:arcane_crucible",
+        "bedrock_identifier": "nexum:grindcore_arcane_crucible",
+        "display_name": "Arcane Crucible",
+        "bedrock_options": {
+          "icon": "grindcore_arcane_crucible",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
     "minecraft:brick": [
       {
         "type": "definition",
@@ -308,6 +334,32 @@
         "display_name": "Ironbloom",
         "bedrock_options": {
           "icon": "grindcore_ironbloom",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:campfire": [
+      {
+        "type": "definition",
+        "model": "grindcore:feast_hearth",
+        "bedrock_identifier": "nexum:grindcore_feast_hearth",
+        "display_name": "Royal Feast Hearth",
+        "bedrock_options": {
+          "icon": "grindcore_feast_hearth",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:cauldron": [
+      {
+        "type": "definition",
+        "model": "grindcore:soup_kettle",
+        "bedrock_identifier": "nexum:grindcore_soup_kettle",
+        "display_name": "Soup Kettle",
+        "bedrock_options": {
+          "icon": "grindcore_soup_kettle",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -532,6 +584,19 @@
         }
       }
     ],
+    "minecraft:enchanting_table": [
+      {
+        "type": "definition",
+        "model": "grindcore:runesmiths_altar",
+        "bedrock_identifier": "nexum:grindcore_runesmiths_altar",
+        "display_name": "Runesmith's Altar",
+        "bedrock_options": {
+          "icon": "grindcore_runesmiths_altar",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
     "minecraft:end_rod": [
       {
         "type": "definition",
@@ -625,6 +690,19 @@
         "display_name": "Fortune Phoenix",
         "bedrock_options": {
           "icon": "grindcore_spirit_fortune_phoenix",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:fletching_table": [
+      {
+        "type": "definition",
+        "model": "grindcore:master_joiners_table",
+        "bedrock_identifier": "nexum:grindcore_master_joiners_table",
+        "display_name": "Master Joiner's Table",
+        "bedrock_options": {
+          "icon": "grindcore_master_joiners_table",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -871,6 +949,19 @@
           "icon": "nexum_sword_t3",
           "allow_offhand": true,
           "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:grindstone": [
+      {
+        "type": "definition",
+        "model": "grindcore:woodturners_lathe",
+        "bedrock_identifier": "nexum:grindcore_woodturners_lathe",
+        "display_name": "Woodturner's Lathe",
+        "bedrock_options": {
+          "icon": "grindcore_woodturners_lathe",
+          "allow_offhand": true,
+          "display_handheld": false
         }
       }
     ],
@@ -1282,6 +1373,17 @@
         "display_name": "Armour Lining",
         "bedrock_options": {
           "icon": "grindcore_armour_lining",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:tannery_tailors_table",
+        "bedrock_identifier": "nexum:grindcore_tannery_tailors_table",
+        "display_name": "Tannery and Tailor's Table",
+        "bedrock_options": {
+          "icon": "grindcore_tannery_tailors_table",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -3042,6 +3144,19 @@
         }
       }
     ],
+    "minecraft:pink_dye": [
+      {
+        "type": "definition",
+        "model": "grindcore:silk_dyeing_vat",
+        "bedrock_identifier": "nexum:grindcore_silk_dyeing_vat",
+        "display_name": "Silk Dyeing Vat",
+        "bedrock_options": {
+          "icon": "grindcore_silk_dyeing_vat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
     "minecraft:pink_petals": [
       {
         "type": "definition",
@@ -3396,6 +3511,19 @@
           "icon": "nexum_sword_t1",
           "allow_offhand": true,
           "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stonecutter": [
+      {
+        "type": "definition",
+        "model": "grindcore:sculptors_pedestal",
+        "bedrock_identifier": "nexum:grindcore_sculptors_pedestal",
+        "display_name": "Sculptor's Pedestal",
+        "bedrock_options": {
+          "icon": "grindcore_sculptors_pedestal",
+          "allow_offhand": true,
+          "display_handheld": false
         }
       }
     ],

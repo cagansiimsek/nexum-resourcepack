@@ -38,6 +38,9 @@
     "grindcore_ancient_timber": {
       "textures": "textures/items/nexum/grindcore_ancient_timber"
     },
+    "grindcore_arcane_crucible": {
+      "textures": "textures/items/nexum/grindcore_arcane_crucible"
+    },
     "grindcore_armour_lining": {
       "textures": "textures/items/nexum/grindcore_armour_lining"
     },
@@ -124,6 +127,9 @@
     },
     "grindcore_exiled_sovereign_egg": {
       "textures": "textures/items/nexum/grindcore_exiled_sovereign_egg"
+    },
+    "grindcore_feast_hearth": {
+      "textures": "textures/items/nexum/grindcore_feast_hearth"
     },
     "grindcore_feathered_crest": {
       "textures": "textures/items/nexum/grindcore_feathered_crest"
@@ -212,6 +218,9 @@
     "grindcore_masons_bench": {
       "textures": "textures/items/nexum/grindcore_masons_bench"
     },
+    "grindcore_master_joiners_table": {
+      "textures": "textures/items/nexum/grindcore_master_joiners_table"
+    },
     "grindcore_mining_pickaxe": {
       "textures": "textures/items/nexum/grindcore_mining_pickaxe"
     },
@@ -275,8 +284,14 @@
     "grindcore_runed_keystone": {
       "textures": "textures/items/nexum/grindcore_runed_keystone"
     },
+    "grindcore_runesmiths_altar": {
+      "textures": "textures/items/nexum/grindcore_runesmiths_altar"
+    },
     "grindcore_saffron_spice": {
       "textures": "textures/items/nexum/grindcore_saffron_spice"
+    },
+    "grindcore_sculptors_pedestal": {
+      "textures": "textures/items/nexum/grindcore_sculptors_pedestal"
     },
     "grindcore_seasoned_timber": {
       "textures": "textures/items/nexum/grindcore_seasoned_timber"
@@ -284,8 +299,14 @@
     "grindcore_shulker_carapace": {
       "textures": "textures/items/nexum/grindcore_shulker_carapace"
     },
+    "grindcore_silk_dyeing_vat": {
+      "textures": "textures/items/nexum/grindcore_silk_dyeing_vat"
+    },
     "grindcore_smiths_forge": {
       "textures": "textures/items/nexum/grindcore_smiths_forge"
+    },
+    "grindcore_soup_kettle": {
+      "textures": "textures/items/nexum/grindcore_soup_kettle"
     },
     "grindcore_sovereign_grip": {
       "textures": "textures/items/nexum/grindcore_sovereign_grip"
@@ -338,6 +359,12 @@
     "grindcore_summoners_altar": {
       "textures": "textures/items/nexum/grindcore_summoners_altar"
     },
+    "grindcore_tannery_tailors_table": {
+      "textures": "textures/items/nexum/grindcore_tannery_tailors_table"
+    },
+    "grindcore_tinkers_foundry": {
+      "textures": "textures/items/nexum/grindcore_tinkers_foundry"
+    },
     "grindcore_treated_timber": {
       "textures": "textures/items/nexum/grindcore_treated_timber"
     },
@@ -361,6 +388,9 @@
     },
     "grindcore_wooden_framework": {
       "textures": "textures/items/nexum/grindcore_wooden_framework"
+    },
+    "grindcore_woodturners_lathe": {
+      "textures": "textures/items/nexum/grindcore_woodturners_lathe"
     },
     "grindcore_woven_cloth": {
       "textures": "textures/items/nexum/grindcore_woven_cloth"
