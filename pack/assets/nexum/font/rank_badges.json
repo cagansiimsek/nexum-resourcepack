@@ -417,8 +417,8 @@
     {
       "type": "bitmap",
       "file": "nexum:font/rank_badges/sidebar-fleur.png",
-      "height": 12,
-      "ascent": 10,
+      "height": 8,
+      "ascent": 7,
       "chars": [
         "\uE2E8"
       ]
