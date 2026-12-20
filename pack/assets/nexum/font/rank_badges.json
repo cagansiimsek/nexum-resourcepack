@@ -197,6 +197,229 @@
       "chars": [
         "\uE2B8"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/currency-money.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2C0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/currency-tokens.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2C1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/currency-gems.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2C2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-heart.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-gg.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-smile.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-cry.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-angry.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-crown.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-sword.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2D9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-shield.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DA"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-pick.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DB"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-wheat.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DC"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-bread.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DD"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-fish.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DE"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-mug.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2DF"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-coin.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-gear.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-scroll.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-fire.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-star.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-skull.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/emoji-cat.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E6"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\uE2D0": -8,
+        "\uE2D2": -177
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/menu-hub.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": [
+        "\uE2D1"
+      ]
     }
   ]
 }
