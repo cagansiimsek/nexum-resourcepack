@@ -406,6 +406,24 @@
       ]
     },
     {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/sidebar-banner.png",
+      "height": 16,
+      "ascent": 11,
+      "chars": [
+        "\uE2E7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/sidebar-fleur.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "\uE2E8"
+      ]
+    },
+    {
       "type": "space",
       "advances": {
         "\uE2D0": -8,
