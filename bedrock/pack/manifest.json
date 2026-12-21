@@ -2,11 +2,11 @@
   "format_version": 2,
   "header": {
     "name": "Nexum Items",
-    "description": "Nexum custom item icons and 3D models for Bedrock (built from the Java pack v2.26.0)",
+    "description": "Nexum custom item icons and 3D models for Bedrock (built from the Java pack v2.30.0)",
     "uuid": "c9288625-2e4c-57a6-b54a-4ab5018f7f63",
     "version": [
       2,
-      26,
+      30,
       1
     ],
     "min_engine_version": [
@@ -21,7 +21,7 @@
       "uuid": "9b1fe7a0-97df-5a34-a992-9c9c9d2195ba",
       "version": [
         2,
-        26,
+        30,
         1
       ],
       "description": "Nexum item icons and 3D models"

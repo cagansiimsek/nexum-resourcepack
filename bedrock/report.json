@@ -1,5 +1,6 @@
 {
   "notes": [
+    "grindcore:fishing_rod: definition type minecraft:condition, used the fallback/first model",
     "nexum:axe_t2: definition type minecraft:range_dispatch, used the fallback/first model",
     "nexum:axe_t3: definition type minecraft:range_dispatch, used the fallback/first model",
     "nexum:axe_t4: definition type minecraft:range_dispatch, used the fallback/first model",
@@ -17,12 +18,12 @@
   ],
   "java_version": [
     2,
-    26,
+    30,
     0
   ],
-  "java_item_definitions": 315,
-  "bedrock_entries": 307,
-  "distinct_icons": 289,
+  "java_item_definitions": 316,
+  "bedrock_entries": 308,
+  "distinct_icons": 290,
   "base_items": {
     "minecraft:angler_pottery_sherd": 2,
     "minecraft:archer_pottery_sherd": 2,
@@ -63,6 +64,7 @@
     "minecraft:explorer_pottery_sherd": 2,
     "minecraft:feather": 1,
     "minecraft:fire_charge": 1,
+    "minecraft:fishing_rod": 1,
     "minecraft:fletching_table": 1,
     "minecraft:flint": 1,
     "minecraft:flow_pottery_sherd": 2,
@@ -340,11 +342,11 @@
   "definitions_without_icon": [],
   "icon_kind_counts": {
     "3d": 203,
-    "flat": 112
+    "flat": 113
   },
   "bedrock_pack_version": [
     2,
-    26,
+    30,
     1
   ],
   "models_3d_converted": 199,

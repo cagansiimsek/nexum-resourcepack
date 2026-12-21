@@ -695,6 +695,19 @@
         }
       }
     ],
+    "minecraft:fishing_rod": [
+      {
+        "type": "definition",
+        "model": "grindcore:fishing_rod",
+        "bedrock_identifier": "nexum:grindcore_fishing_rod",
+        "display_name": "Fishing Rod",
+        "bedrock_options": {
+          "icon": "grindcore_fishing_rod",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      }
+    ],
     "minecraft:fletching_table": [
       {
         "type": "definition",

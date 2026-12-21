@@ -140,6 +140,9 @@
     "grindcore_fieldmint": {
       "textures": "textures/items/nexum/grindcore_fieldmint"
     },
+    "grindcore_fishing_rod": {
+      "textures": "textures/items/nexum/grindcore_fishing_rod"
+    },
     "grindcore_flour": {
       "textures": "textures/items/nexum/grindcore_flour"
     },
