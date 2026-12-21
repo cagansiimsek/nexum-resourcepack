@@ -5,30 +5,31 @@ GD=(160,118,20,255); G=(224,177,30,255); GH=(255,233,138,255)
 LN=(53,201,190,255); LND=(31,143,135,255); HK=(200,200,210,255); HKD=(120,120,135,255)
 STAR=(255,255,255,255)
 def rod(cast=False):
+    # thick version (owner 2026-12-21 "looks too thin"): a 2-pixel shaft with a dark outline, a 3-pixel grip
     im=Image.new('RGBA',(16,16),(0,0,0,0)); px=im.load()
-    # shaft diagonal from (2,13) to (13,2); thickness 1 with outline on lower side
-    pts=[(2+i,13-i) for i in range(12)]
+    pts=[(1+i,13-i) for i in range(12)]          # main diagonal (lower-left to upper-right)
+    def put(x,y,c):
+        if 0<=x<16 and 0<=y<16: px[x,y]=c
+    # outline first: one pixel around the 2-wide shaft
     for i,(x,y) in enumerate(pts):
-        if i<3: c=WD if i%2 else (70,44,22,255)  # wrapped grip
-        elif i==3: c=G      # ferrule
-        elif i<8: c=WL
-        elif i==8: c=G      # ferrule
-        elif i<11: c=WH
-        else: c=GH          # tip
-        px[x,y]=c
-        if i<11:
-            px[x,y+1]=OUT if i!=3 and i!=8 else GD
-    # reel on the grip
-    px[4,11]=G; px[3,11]=GD
-    # butt cap
-    px[1,14]=G; px[2,14]=GD; px[1,13]=GD
+        for dx,dy in ((-1,0),(0,1),(1,1),(2,0),(1,-1),(0,-1),(-1,1),(2,-1)):
+            put(x+dx,y+dy,OUT)
+    for i,(x,y) in enumerate(pts):
+        if i<4: c,c2=((70,44,22,255),WD) if i%2 else (WD,(70,44,22,255))   # wrapped grip
+        elif i in (4,8): c,c2=G,GD                                          # gold rings
+        elif i<8: c,c2=WL,WD
+        elif i<11: c,c2=WH,WL
+        else: c,c2=GH,G                                                     # tip
+        put(x,y,c); put(x+1,y,c2)
+    # reel
+    put(3,9,GD); put(4,9,G); put(4,8,GD)
     if not cast:
-        for y in range(3,12): px[13,y]=LN if y%2 else LND
-        px[13,12]=HK; px[12,13]=HKD; px[12,12]=HKD
+        for y in range(3,13): put(14,y,LN if y%2 else LND)
+        put(14,13,HK); put(13,14,HKD); put(14,14,HKD)
     return im
 def frames(cast):
     base=rod(cast); fr=[]
-    shaft=[(2+i,13-i) for i in range(12)]
+    shaft=[(1+i,13-i) for i in range(12)]
     seq=[4,5,6,7,9,10,11]
     for k in range(len(seq)+3):
         f=base.copy(); p=f.load()
