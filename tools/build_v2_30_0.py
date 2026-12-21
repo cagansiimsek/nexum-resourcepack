@@ -1,7 +1,7 @@
 """SkyGrind combined resource pack v2.30.0 (2026-12-21): v2.29.0 plus the Fishing Rod look (feedback #250, owner "yep"):
 grindcore:fishing_rod, a 16x16 rod (wrapped grip, gold ferrules and reel, teal line) with a light that runs up the shaft every
 few seconds (animated texture), and its cast state (no line) through the minecraft:fishing_rod/cast condition.
-    python3 tools/fishing_rod.py   (draws the two strips into /tmp/rod)
+    (vanilla fishing_rod.png + fishing_rod_cast.png of the 1.21.4 assets in /tmp/vrod) python3 tools/fishing_rod.py
     python3 -I tools/build_v2_30_0.py /tmp/rod"""
 from pathlib import Path
 import json, sys, zipfile
