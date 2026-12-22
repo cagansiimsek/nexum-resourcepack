@@ -173,6 +173,24 @@
     },
     {
       "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-iron-guard.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2B9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-crowns-mandate.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2BA"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "nexum:font/rank_badges/alpha-tester.png",
       "height": 9,
       "ascent": 7,
