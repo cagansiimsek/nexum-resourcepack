@@ -14,8 +14,14 @@
     "grindcore_acc_forest_antlers": {
       "textures": "textures/items/nexum/grindcore_acc_forest_antlers"
     },
+    "grindcore_acc_frost_crown": {
+      "textures": "textures/items/nexum/grindcore_acc_frost_crown"
+    },
     "grindcore_acc_merchant_top_hat": {
       "textures": "textures/items/nexum/grindcore_acc_merchant_top_hat"
+    },
+    "grindcore_acc_midwinter_hood": {
+      "textures": "textures/items/nexum/grindcore_acc_midwinter_hood"
     },
     "grindcore_acc_miner_cap": {
       "textures": "textures/items/nexum/grindcore_acc_miner_cap"
@@ -31,6 +37,9 @@
     },
     "grindcore_acc_trapper_hat": {
       "textures": "textures/items/nexum/grindcore_acc_trapper_hat"
+    },
+    "grindcore_acc_woolly_winter_hat": {
+      "textures": "textures/items/nexum/grindcore_acc_woolly_winter_hat"
     },
     "grindcore_advanced_grip": {
       "textures": "textures/items/nexum/grindcore_advanced_grip"
@@ -769,6 +778,12 @@
     },
     "nexum_ornament_great_engine": {
       "textures": "textures/items/nexum/nexum_ornament_great_engine"
+    },
+    "nexum_ornament_midwinter_tree": {
+      "textures": "textures/items/nexum/nexum_ornament_midwinter_tree"
+    },
+    "nexum_ornament_snowman": {
+      "textures": "textures/items/nexum/nexum_ornament_snowman"
     },
     "nexum_ornament_spirit_lantern": {
       "textures": "textures/items/nexum/nexum_ornament_spirit_lantern"

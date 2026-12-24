@@ -1627,11 +1627,33 @@
       },
       {
         "type": "definition",
+        "model": "grindcore:acc_frost_crown",
+        "bedrock_identifier": "nexum:grindcore_acc_frost_crown",
+        "display_name": "Frost Crown",
+        "bedrock_options": {
+          "icon": "grindcore_acc_frost_crown",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "grindcore:acc_merchant_top_hat",
         "bedrock_identifier": "nexum:grindcore_acc_merchant_top_hat",
         "display_name": "Merchant's Top Hat",
         "bedrock_options": {
           "icon": "grindcore_acc_merchant_top_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_midwinter_hood",
+        "bedrock_identifier": "nexum:grindcore_acc_midwinter_hood",
+        "display_name": "Midwinter Hood",
+        "bedrock_options": {
+          "icon": "grindcore_acc_midwinter_hood",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -1687,6 +1709,17 @@
         "display_name": "Trapper Hat",
         "bedrock_options": {
           "icon": "grindcore_acc_trapper_hat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "grindcore:acc_woolly_winter_hat",
+        "bedrock_identifier": "nexum:grindcore_acc_woolly_winter_hat",
+        "display_name": "Woolly Winter Hat",
+        "bedrock_options": {
+          "icon": "grindcore_acc_woolly_winter_hat",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -2941,6 +2974,28 @@
         "display_name": "The Great Engine",
         "bedrock_options": {
           "icon": "nexum_ornament_great_engine",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_midwinter_tree",
+        "bedrock_identifier": "nexum:nexum_ornament_midwinter_tree",
+        "display_name": "Midwinter Tree",
+        "bedrock_options": {
+          "icon": "nexum_ornament_midwinter_tree",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:ornament_snowman",
+        "bedrock_identifier": "nexum:nexum_ornament_snowman",
+        "display_name": "Snowman",
+        "bedrock_options": {
+          "icon": "nexum_ornament_snowman",
           "allow_offhand": true,
           "display_handheld": false
         }

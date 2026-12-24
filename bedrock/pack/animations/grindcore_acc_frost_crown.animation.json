@@ -1,0 +1,233 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.grindcore_acc_frost_crown.thirdperson_main_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -10.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      -75.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      0.35,
+      0.35,
+      0.35
+     ]
+    }
+   }
+  },
+  "animation.grindcore_acc_frost_crown.thirdperson_off_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.grindcore_acc_frost_crown.firstperson_main_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -11.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      -45.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      0.4,
+      0.4,
+      0.4
+     ]
+    }
+   }
+  },
+  "animation.grindcore_acc_frost_crown.firstperson_off_hand": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.grindcore_acc_frost_crown.thirdperson_head": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      20.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "animation.grindcore_acc_frost_crown.firstperson_head": {
+   "loop": true,
+   "bones": {
+    "nexum_z": {
+     "position": [
+      0.0,
+      20.0,
+      0.0
+     ],
+     "rotation": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    "nexum_y": {
+     "rotation": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "nexum_x": {
+     "rotation": [
+      0.0,
+      0,
+      0
+     ]
+    },
+    "nexum_m": {
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}
