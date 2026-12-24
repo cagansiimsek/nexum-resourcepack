@@ -1,6 +1,6 @@
 """SkyGrind combined resource pack v2.33.0 (2026-12-24): v2.32.0 plus the Frost Fair winter cosmetics of the Snowfall Crate
 (three hats acc_woolly_winter_hat, acc_midwinter_hood, acc_frost_crown and two Town ornaments ornament_snowman,
-ornament_midwinter_tree; drawn by tools/winter_cosmetics.py into pack/).
+ornament_midwinter_tree; drawn by tools/winter_cosmetics.py into pack/) and the [Rime Breaker] tag badge (U+E2BB, from Skygrind rank-badges).
     python3 -I tools/build_v2_33_0.py
 Builds releases/...-v2.33.0.zip from the v2.32.0 zip and the new pack/ files."""
 from pathlib import Path
@@ -15,6 +15,8 @@ for ns, kind in (('grindcore', ''), ('nexum', 'ornament/')):
     ids = ('acc_woolly_winter_hat', 'acc_midwinter_hood', 'acc_frost_crown') if ns == 'grindcore' else ('ornament_snowman', 'ornament_midwinter_tree')
     for i in ids:
         NEW_FILES += [f'assets/{ns}/items/{i}.json', f'assets/{ns}/models/item/{kind}{i}.json', f'assets/{ns}/textures/item/{kind}{i}.png']
+NEW_FILES += ['assets/nexum/textures/font/rank_badges/tag-rime-breaker.png']
+REPLACED = ['assets/nexum/font/rank_badges.json']
 with zipfile.ZipFile(BASE) as z:
     base = {n: z.read(n) for n in z.namelist() if not n.endswith('/')}
     infos = {n: z.getinfo(n) for n in base}
@@ -22,7 +24,7 @@ assert not any(n in base for n in NEW_FILES), 'already in the base pack'
 meta = json.loads(base['pack.mcmeta'])
 meta['pack']['description'] = meta['pack']['description'].replace('v2.32.0', 'v2.33.0') + ', winter cosmetics'
 meta_b = (json.dumps(meta, indent=2, ensure_ascii=False) + '\n').encode('utf-8')
-changed = {n: (ROOT / 'pack' / n).read_bytes() for n in NEW_FILES}
+changed = {n: (ROOT / 'pack' / n).read_bytes() for n in NEW_FILES + REPLACED}
 changed['pack.mcmeta'] = meta_b
 with zipfile.ZipFile(NEW, 'w', zipfile.ZIP_DEFLATED) as out:
     for n, b in base.items():

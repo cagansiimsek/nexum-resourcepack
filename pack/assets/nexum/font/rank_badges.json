@@ -209,6 +209,15 @@
     },
     {
       "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-rime-breaker.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2BB"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "nexum:font/rank_badges/bilkent.png",
       "height": 9,
       "ascent": 7,
