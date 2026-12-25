@@ -1,0 +1,11 @@
+{
+  "base": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.33.0.zip",
+  "pack": "SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.33.1.zip",
+  "entries": 8033,
+  "bettermodel_old": 6652,
+  "bettermodel_new": 6689,
+  "rime_engine_files": 18,
+  "changed_outside_bettermodel": [],
+  "bytes": 9670106,
+  "sha1": "e7bfc300e65157759a5c16aa5e695fc1c7028c3b"
+}
