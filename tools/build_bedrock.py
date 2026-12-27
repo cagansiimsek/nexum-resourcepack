@@ -218,7 +218,7 @@ def rot_matrix(rx, ry, rz):
     mx = np.array([[1, 0, 0], [0, cx, -sx], [0, sx, cx]])
     my = np.array([[cy, 0, sy], [0, 1, 0], [-sy, 0, cy]])
     mz = np.array([[cz, -sz, 0], [sz, cz, 0], [0, 0, 1]])
-    return mz @ my @ mx
+    return mx @ my @ mz  # the game's order (ItemTransform, rotationXYZ): the other way round every icon with two angles is drawn crooked
 
 
 AXIS_VEC = {"x": (1, 0, 0), "y": (0, 1, 0), "z": (0, 0, 1)}
