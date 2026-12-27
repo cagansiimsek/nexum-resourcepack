@@ -18,12 +18,12 @@
   ],
   "java_version": [
     2,
-    34,
+    35,
     0
   ],
-  "java_item_definitions": 326,
-  "bedrock_entries": 318,
-  "distinct_icons": 300,
+  "java_item_definitions": 346,
+  "bedrock_entries": 338,
+  "distinct_icons": 320,
   "base_items": {
     "minecraft:angler_pottery_sherd": 2,
     "minecraft:archer_pottery_sherd": 2,
@@ -107,7 +107,7 @@
     "minecraft:netherite_sword": 1,
     "minecraft:oak_log": 1,
     "minecraft:oak_sapling": 1,
-    "minecraft:paper": 147,
+    "minecraft:paper": 167,
     "minecraft:phantom_membrane": 1,
     "minecraft:pink_dye": 1,
     "minecraft:pink_petals": 2,
@@ -344,11 +344,11 @@
   "definitions_without_icon": [],
   "icon_kind_counts": {
     "3d": 208,
-    "flat": 118
+    "flat": 138
   },
   "bedrock_pack_version": [
     2,
-    34,
+    35,
     1
   ],
   "models_3d_converted": 204,

@@ -479,6 +479,12 @@ def bubble_uses(pack_ids):
     return out
 
 
+def emoji_uses(pack_ids):
+    """The pictures of the /emojis menu (2026-12-27): nexum:emoji_<code>, set in code by EmojiMenu on PAPER."""
+    return [(BASE_ITEM_PAPER, iid, ":" + iid.removeprefix("nexum:emoji_") + ":", "EmojiMenu (/emojis, base PAPER)")
+            for iid in sorted(pack_ids) if iid.startswith("nexum:emoji_")]
+
+
 # ---------------------------------------------------------------- 3D: Java elements -> Bedrock geometry + attachable
 # Conventions (after Kas-tle's java2bedrock; the numbers below were NOT verified in a Bedrock client, see README):
 #   Bedrock x = 8 - java x (mirrored), y = java y, z = java z - 8; cube origin = [8 - to_x, from_y, from_z - 8].
@@ -719,7 +725,7 @@ def build(java_zip, repo):
     defs = pack.item_defs()
     notes = []
     report = {"notes": notes}
-    uses = gather_uses(repo, notes) + bubble_uses(defs.keys())
+    uses = gather_uses(repo, notes) + bubble_uses(defs.keys()) + emoji_uses(defs.keys())
 
     # model -> (png, handheld)
     icons, kinds, missing_icons = {}, {}, []

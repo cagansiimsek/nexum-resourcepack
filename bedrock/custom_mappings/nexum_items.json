@@ -2973,6 +2973,226 @@
       },
       {
         "type": "definition",
+        "model": "nexum:emoji_angry",
+        "bedrock_identifier": "nexum:nexum_emoji_angry",
+        "display_name": ":angry:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_angry",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_bread",
+        "bedrock_identifier": "nexum:nexum_emoji_bread",
+        "display_name": ":bread:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_bread",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_cat",
+        "bedrock_identifier": "nexum:nexum_emoji_cat",
+        "display_name": ":cat:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_cat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_coin",
+        "bedrock_identifier": "nexum:nexum_emoji_coin",
+        "display_name": ":coin:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_coin",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_crown",
+        "bedrock_identifier": "nexum:nexum_emoji_crown",
+        "display_name": ":crown:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_crown",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_cry",
+        "bedrock_identifier": "nexum:nexum_emoji_cry",
+        "display_name": ":cry:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_cry",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_fire",
+        "bedrock_identifier": "nexum:nexum_emoji_fire",
+        "display_name": ":fire:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_fire",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_fish",
+        "bedrock_identifier": "nexum:nexum_emoji_fish",
+        "display_name": ":fish:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_fish",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_gear",
+        "bedrock_identifier": "nexum:nexum_emoji_gear",
+        "display_name": ":gear:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_gear",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_gg",
+        "bedrock_identifier": "nexum:nexum_emoji_gg",
+        "display_name": ":gg:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_gg",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_heart",
+        "bedrock_identifier": "nexum:nexum_emoji_heart",
+        "display_name": ":heart:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_heart",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_mug",
+        "bedrock_identifier": "nexum:nexum_emoji_mug",
+        "display_name": ":mug:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_mug",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_pick",
+        "bedrock_identifier": "nexum:nexum_emoji_pick",
+        "display_name": ":pick:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_pick",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_scroll",
+        "bedrock_identifier": "nexum:nexum_emoji_scroll",
+        "display_name": ":scroll:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_scroll",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_shield",
+        "bedrock_identifier": "nexum:nexum_emoji_shield",
+        "display_name": ":shield:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_shield",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_skull",
+        "bedrock_identifier": "nexum:nexum_emoji_skull",
+        "display_name": ":skull:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_skull",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_smile",
+        "bedrock_identifier": "nexum:nexum_emoji_smile",
+        "display_name": ":smile:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_smile",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_star",
+        "bedrock_identifier": "nexum:nexum_emoji_star",
+        "display_name": ":star:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_star",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_sword",
+        "bedrock_identifier": "nexum:nexum_emoji_sword",
+        "display_name": ":sword:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_sword",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:emoji_wheat",
+        "bedrock_identifier": "nexum:nexum_emoji_wheat",
+        "display_name": ":wheat:",
+        "bedrock_options": {
+          "icon": "nexum_emoji_wheat",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "nexum:ornament_automaton",
         "bedrock_identifier": "nexum:nexum_ornament_automaton",
         "display_name": "Clockwork Automaton Figure",

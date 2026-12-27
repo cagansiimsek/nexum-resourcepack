@@ -713,6 +713,66 @@
     "nexum_decor_weathervane": {
       "textures": "textures/items/nexum/nexum_decor_weathervane"
     },
+    "nexum_emoji_angry": {
+      "textures": "textures/items/nexum/nexum_emoji_angry"
+    },
+    "nexum_emoji_bread": {
+      "textures": "textures/items/nexum/nexum_emoji_bread"
+    },
+    "nexum_emoji_cat": {
+      "textures": "textures/items/nexum/nexum_emoji_cat"
+    },
+    "nexum_emoji_coin": {
+      "textures": "textures/items/nexum/nexum_emoji_coin"
+    },
+    "nexum_emoji_crown": {
+      "textures": "textures/items/nexum/nexum_emoji_crown"
+    },
+    "nexum_emoji_cry": {
+      "textures": "textures/items/nexum/nexum_emoji_cry"
+    },
+    "nexum_emoji_fire": {
+      "textures": "textures/items/nexum/nexum_emoji_fire"
+    },
+    "nexum_emoji_fish": {
+      "textures": "textures/items/nexum/nexum_emoji_fish"
+    },
+    "nexum_emoji_gear": {
+      "textures": "textures/items/nexum/nexum_emoji_gear"
+    },
+    "nexum_emoji_gg": {
+      "textures": "textures/items/nexum/nexum_emoji_gg"
+    },
+    "nexum_emoji_heart": {
+      "textures": "textures/items/nexum/nexum_emoji_heart"
+    },
+    "nexum_emoji_mug": {
+      "textures": "textures/items/nexum/nexum_emoji_mug"
+    },
+    "nexum_emoji_pick": {
+      "textures": "textures/items/nexum/nexum_emoji_pick"
+    },
+    "nexum_emoji_scroll": {
+      "textures": "textures/items/nexum/nexum_emoji_scroll"
+    },
+    "nexum_emoji_shield": {
+      "textures": "textures/items/nexum/nexum_emoji_shield"
+    },
+    "nexum_emoji_skull": {
+      "textures": "textures/items/nexum/nexum_emoji_skull"
+    },
+    "nexum_emoji_smile": {
+      "textures": "textures/items/nexum/nexum_emoji_smile"
+    },
+    "nexum_emoji_star": {
+      "textures": "textures/items/nexum/nexum_emoji_star"
+    },
+    "nexum_emoji_sword": {
+      "textures": "textures/items/nexum/nexum_emoji_sword"
+    },
+    "nexum_emoji_wheat": {
+      "textures": "textures/items/nexum/nexum_emoji_wheat"
+    },
     "nexum_fx_compass_needle": {
       "textures": "textures/items/nexum/nexum_fx_compass_needle"
     },
