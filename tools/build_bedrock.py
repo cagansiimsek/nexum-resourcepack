@@ -450,6 +450,10 @@ def gather_uses(repo, notes):
             add("PAPER", sd["model"], strip_mm(sd.get("name", "")), "decorations.yml shop." + sid + " (TrophyDisplays, base PAPER)")
 
     towns = load_yaml(cfg / "towns.yml")
+    # Town menu (2026-12-27): the grey picture of a kind that is not built yet, on the kind's own icon item.
+    for fid, model in ((towns.get("menu") or {}).get("unbuilt-icons") or {}).items():
+        family = towns["families"][fid]
+        add(family["icon"], model, strip_mm(family.get("name", fid)) + " (not built)", "towns.yml menu.unbuilt-icons." + fid)
     desk = None
     def find_desk(node):
         if isinstance(node, dict):

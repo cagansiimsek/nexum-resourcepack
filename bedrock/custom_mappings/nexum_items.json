@@ -132,6 +132,17 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:town_smeltery_unbuilt",
+        "bedrock_identifier": "nexum:nexum_town_smeltery_unbuilt",
+        "display_name": "Smeltery (not built)",
+        "bedrock_options": {
+          "icon": "nexum_town_smeltery_unbuilt",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:blaze_powder": [
@@ -260,6 +271,17 @@
         "display_name": "Artisan Bread",
         "bedrock_options": {
           "icon": "grindcore_artisan_bread",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:town_bakery_unbuilt",
+        "bedrock_identifier": "nexum:nexum_town_bakery_unbuilt",
+        "display_name": "Bakery (not built)",
+        "bedrock_options": {
+          "icon": "nexum_town_bakery_unbuilt",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -503,6 +525,19 @@
         "display_name": "Copper Leggings",
         "bedrock_options": {
           "icon": "nexum_armour_t1_leggings",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:crafting_table": [
+      {
+        "type": "definition",
+        "model": "nexum:town_carpentry_unbuilt",
+        "bedrock_identifier": "nexum:nexum_town_carpentry_unbuilt",
+        "display_name": "Carpentry (not built)",
+        "bedrock_options": {
+          "icon": "nexum_town_carpentry_unbuilt",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -1397,6 +1432,19 @@
         "display_name": "Tannery and Tailor's Table",
         "bedrock_options": {
           "icon": "grindcore_tannery_tailors_table",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:loom": [
+      {
+        "type": "definition",
+        "model": "nexum:town_loom_house_unbuilt",
+        "bedrock_identifier": "nexum:nexum_town_loom_house_unbuilt",
+        "display_name": "Loom House (not built)",
+        "bedrock_options": {
+          "icon": "nexum_town_loom_house_unbuilt",
           "allow_offhand": true,
           "display_handheld": false
         }
@@ -3590,6 +3638,17 @@
         "display_name": "Sculptor's Pedestal",
         "bedrock_options": {
           "icon": "grindcore_sculptors_pedestal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "nexum:town_masonry_unbuilt",
+        "bedrock_identifier": "nexum:nexum_town_masonry_unbuilt",
+        "display_name": "Masonry (not built)",
+        "bedrock_options": {
+          "icon": "nexum_town_masonry_unbuilt",
           "allow_offhand": true,
           "display_handheld": false
         }

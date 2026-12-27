@@ -842,6 +842,21 @@
     "nexum_sword_t4": {
       "textures": "textures/items/nexum/nexum_sword_t4"
     },
+    "nexum_town_bakery_unbuilt": {
+      "textures": "textures/items/nexum/nexum_town_bakery_unbuilt"
+    },
+    "nexum_town_carpentry_unbuilt": {
+      "textures": "textures/items/nexum/nexum_town_carpentry_unbuilt"
+    },
+    "nexum_town_loom_house_unbuilt": {
+      "textures": "textures/items/nexum/nexum_town_loom_house_unbuilt"
+    },
+    "nexum_town_masonry_unbuilt": {
+      "textures": "textures/items/nexum/nexum_town_masonry_unbuilt"
+    },
+    "nexum_town_smeltery_unbuilt": {
+      "textures": "textures/items/nexum/nexum_town_smeltery_unbuilt"
+    },
     "nexum_trophy_geode_bronze": {
       "textures": "textures/items/nexum/nexum_trophy_geode_bronze"
     },
