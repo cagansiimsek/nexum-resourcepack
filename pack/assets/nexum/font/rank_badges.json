@@ -209,6 +209,24 @@
     },
     {
       "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-frostbitten.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2BC"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nexum:font/rank_badges/tag-midwinter.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uE2BD"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "nexum:font/rank_badges/tag-rime-breaker.png",
       "height": 9,
       "ascent": 7,

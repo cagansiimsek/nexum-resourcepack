@@ -1,9 +1,9 @@
 # Nexum Bedrock pack (generated)
 
-Built by `tools/build_bedrock.py` from the Java pack v2.35.0 (Bedrock pack version 2.35.1). 338 Geyser item mappings,
+Built by `tools/build_bedrock.py` from the Java pack v2.36.0 (Bedrock pack version 2.36.1). 338 Geyser item mappings,
 320 icons, 204 3D models (204 attachables). Do not edit by hand: re-run the tool after each new Java pack.
 
-    python3 -I tools/build_bedrock.py releases/SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.35.0.zip <path to the Skygrind repo>
+    python3 -I tools/build_bedrock.py releases/SkyGrind-Combined-Assets-1.21.4-1.21.11-v2.36.0.zip <path to the Skygrind repo>
 
 ## Go-live steps (Ops)
 
