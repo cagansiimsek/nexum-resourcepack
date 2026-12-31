@@ -18,12 +18,12 @@
   ],
   "java_version": [
     2,
-    36,
+    37,
     0
   ],
-  "java_item_definitions": 346,
-  "bedrock_entries": 338,
-  "distinct_icons": 320,
+  "java_item_definitions": 347,
+  "bedrock_entries": 339,
+  "distinct_icons": 321,
   "base_items": {
     "minecraft:angler_pottery_sherd": 2,
     "minecraft:archer_pottery_sherd": 2,
@@ -119,6 +119,7 @@
     "minecraft:quartz": 1,
     "minecraft:rabbit_foot": 1,
     "minecraft:rabbit_hide": 1,
+    "minecraft:raw_gold": 1,
     "minecraft:raw_iron": 1,
     "minecraft:redstone": 1,
     "minecraft:scrape_pottery_sherd": 1,
@@ -344,11 +345,11 @@
   "definitions_without_icon": [],
   "icon_kind_counts": {
     "3d": 208,
-    "flat": 138
+    "flat": 139
   },
   "bedrock_pack_version": [
     2,
-    36,
+    37,
     1
   ],
   "models_3d_converted": 204,

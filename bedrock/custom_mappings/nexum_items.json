@@ -3643,6 +3643,19 @@
         }
       }
     ],
+    "minecraft:raw_gold": [
+      {
+        "type": "definition",
+        "model": "nexum:steward_seal",
+        "bedrock_identifier": "nexum:nexum_steward_seal",
+        "display_name": "The Steward",
+        "bedrock_options": {
+          "icon": "nexum_steward_seal",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
     "minecraft:raw_iron": [
       {
         "type": "definition",

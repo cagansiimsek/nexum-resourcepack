@@ -890,6 +890,9 @@
     "nexum_sickle_t4": {
       "textures": "textures/items/nexum/nexum_sickle_t4"
     },
+    "nexum_steward_seal": {
+      "textures": "textures/items/nexum/nexum_steward_seal"
+    },
     "nexum_sword_t1": {
       "textures": "textures/items/nexum/nexum_sword_t1"
     },

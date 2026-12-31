@@ -479,6 +479,14 @@ def bubble_uses(pack_ids):
     return out
 
 
+def steward_uses(repo):
+    """The gold Steward item (2026-12-31): steward-menu.yml button.material and button.model."""
+    button = load_yaml(Path(repo) / "plugin-configs" / "GrindCore" / "steward-menu.yml").get("button") or {}
+    if not button.get("model"):
+        return []
+    return [("minecraft:" + button["material"].lower(), button["model"], "The Steward", "steward-menu.yml:button")]
+
+
 def emoji_uses(pack_ids):
     """The pictures of the /emojis menu (2026-12-27): nexum:emoji_<code>, set in code by EmojiMenu on PAPER."""
     return [(BASE_ITEM_PAPER, iid, ":" + iid.removeprefix("nexum:emoji_") + ":", "EmojiMenu (/emojis, base PAPER)")
@@ -725,7 +733,7 @@ def build(java_zip, repo):
     defs = pack.item_defs()
     notes = []
     report = {"notes": notes}
-    uses = gather_uses(repo, notes) + bubble_uses(defs.keys()) + emoji_uses(defs.keys())
+    uses = gather_uses(repo, notes) + bubble_uses(defs.keys()) + emoji_uses(defs.keys()) + steward_uses(repo)
 
     # model -> (png, handheld)
     icons, kinds, missing_icons = {}, {}, []
