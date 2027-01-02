@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "reference",
+      "id": "nexum:rank_badges"
+    },
+    {
+      "type": "reference",
+      "id": "nexum:menu_engine"
+    }
+  ]
+}

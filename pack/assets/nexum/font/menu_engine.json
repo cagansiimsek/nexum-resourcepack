@@ -1,0 +1,198 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue800": -1,
+    "\ue801": -2,
+    "\ue802": -4,
+    "\ue803": -8,
+    "\ue804": -16,
+    "\ue805": -32,
+    "\ue806": -64,
+    "\ue807": -128,
+    "\ue808": -256,
+    "\ue810": 1,
+    "\ue811": 2,
+    "\ue812": 4,
+    "\ue813": 8,
+    "\ue814": 16,
+    "\ue815": 32,
+    "\ue816": 64,
+    "\ue817": 128,
+    "\ue818": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_1.png",
+   "height": 144,
+   "ascent": 19,
+   "chars": [
+    "\ue821"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_2.png",
+   "height": 162,
+   "ascent": 19,
+   "chars": [
+    "\ue822"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_3.png",
+   "height": 180,
+   "ascent": 19,
+   "chars": [
+    "\ue823"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_4.png",
+   "height": 198,
+   "ascent": 19,
+   "chars": [
+    "\ue824"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_5.png",
+   "height": 216,
+   "ascent": 19,
+   "chars": [
+    "\ue825"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/engine_6.png",
+   "height": 234,
+   "ascent": 19,
+   "chars": [
+    "\ue826"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/plate.png",
+   "height": 14,
+   "ascent": 11,
+   "chars": [
+    "\ue830"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/plate_wide.png",
+   "height": 14,
+   "ascent": 11,
+   "chars": [
+    "\ue831"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/gauge_trade.png",
+   "height": 25,
+   "ascent": 22,
+   "chars": [
+    "\ue834"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/gauge_travel.png",
+   "height": 25,
+   "ascent": 22,
+   "chars": [
+    "\ue835"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/gauge_gems.png",
+   "height": 25,
+   "ascent": 22,
+   "chars": [
+    "\ue836"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/gauge_capital.png",
+   "height": 25,
+   "ascent": 22,
+   "chars": [
+    "\ue837"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/gauge_town.png",
+   "height": 25,
+   "ascent": 22,
+   "chars": [
+    "\ue838"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -3,
+   "chars": [
+    "\ue840"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -21,
+   "chars": [
+    "\ue841"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -39,
+   "chars": [
+    "\ue842"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -57,
+   "chars": [
+    "\ue843"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -75,
+   "chars": [
+    "\ue844"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "nexum:font/menu/button.png",
+   "height": 20,
+   "ascent": -93,
+   "chars": [
+    "\ue845"
+   ]
+  }
+ ]
+}
